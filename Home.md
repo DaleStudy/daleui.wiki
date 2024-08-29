@@ -1,6 +1,6 @@
 ## Philoshophy
 
-- Collaboration between designers and developers
+- Design/Engineering Collaboration
 - Mobile-first
 - Accessible
 - Developer Experience (API Design, Type-Safe, Documentation)
