@@ -1,5 +1,4 @@
 ## Philoshophy
-
 - Design/Engineering Collaboration
 - Mobile-first
 - Accessible
