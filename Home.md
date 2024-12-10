@@ -17,3 +17,4 @@
 - Vitest
 - ESLint
 - Prettier
+- Bun
