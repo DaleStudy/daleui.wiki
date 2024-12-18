@@ -10,6 +10,7 @@
 - Figma: https://www.figma.com/team_invite/redeem/indZ8WhOKqLipRxJ0dKIVd
 - React
 - Vite
+- PandaCSS
 - HappyDom
 - Storybook
 - Chromatic
