@@ -10,6 +10,6 @@
 * Vitest
 * ESLint
 * Prettier
-* GitHubActions
+* GitHub Actions
 * npm
 * Bun
