@@ -11,5 +11,6 @@
 * ESLint
 * Prettier
 * GitHub Actions
+* GitHub Projects
 * npm
 * Bun
