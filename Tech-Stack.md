@@ -2,6 +2,7 @@
 * React
 * Vite
 * PandaCSS
+* RadixUI
 * HappyDom
 * Storybook
 * Chromatic
@@ -9,6 +10,6 @@
 * Vitest
 * ESLint
 * Prettier
-* GitHub Actions
+* GitHubActions
 * npm
 * Bun
