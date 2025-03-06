@@ -5,6 +5,7 @@
 - GitHub: https://github.com/DaleSeo
 - LinkedIn: https://www.linkedin.com/in/daleseo/
 - 기여 시간: 5시간/주
+- 참여 계기: 
 
 ## 비케이
 - Role: Design Lead
