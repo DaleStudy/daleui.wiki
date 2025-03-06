@@ -10,7 +10,7 @@
 - Role: Design Lead
 
 ## Chuck
-- Role: Designer
+- Role: Senior Designer
 
 ## sehwan
 - Role: Engineer (+ Designer)
@@ -19,7 +19,7 @@
 - Role: Engineer (+ Designer)
 
 ## Evan
-- Role: Engineer
+- Role: Senior Engineer
 
 ## 선재
 - Role: Engineer
@@ -31,4 +31,4 @@
 - Role: Engineer
 
 ## Lyla
-- Role: Engineer
+- Role: Junior Engineer
