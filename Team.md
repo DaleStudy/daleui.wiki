@@ -1,6 +1,8 @@
 - 깃허브 팀: https://github.com/orgs/DaleStudy/teams/daleui
 
 ## 달레
+- GitHub: https://github.com/DaleSeo
+- LinkedIn: https://www.linkedin.com/in/daleseo/
 
 ## 비케이
 
