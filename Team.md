@@ -1,7 +1,7 @@
 - 깃허브 팀: https://github.com/orgs/DaleStudy/teams/daleui
 
 ## 달레
-- Role: 프로젝트 홍보, 후원 구걸?
+- Role: 프로젝트 홍보, 후원 구걸?, 마음 관리??
 - GitHub: https://github.com/DaleSeo
 - LinkedIn: https://www.linkedin.com/in/daleseo/
 - 기여 시간: 5시간/주
