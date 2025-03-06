@@ -3,6 +3,7 @@
 ## 달레
 - GitHub: https://github.com/DaleSeo
 - LinkedIn: https://www.linkedin.com/in/daleseo/
+- 기여 시간: 5시간/주
 
 ## 비케이
 
