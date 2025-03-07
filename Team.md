@@ -6,6 +6,7 @@
 
 - Role: 프로젝트 홍보, 후원금 모금, 마음 관리??
 - GitHub: https://github.com/DaleSeo
+- Discord: DaleSeo
 - LinkedIn: https://www.linkedin.com/in/daleseo/
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
@@ -16,6 +17,7 @@
 
 - Role: Designer
 - GitHub: https://github.com/bkidea
+- Discord: 비케이
 - LinkedIn: https://www.linkedin.com/in/bkidea/
 - Location: 🇰🇷
 - Capacity: ?
@@ -26,6 +28,7 @@
 
 - Role: Designer
 - GitHub: https://github.com/graycrisp
+- Discord: Chuck(척)
 - LinkedIn: https://www.linkedin.com/in/graycrisp/
 - Location: 🇨🇦 Vancover
 - Capacity: ?
@@ -36,6 +39,7 @@
 모두 만나서 반갑습니다. 👋
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/nhistory
+- Discord: sehwan
 - LinkedIn: https://www.linkedin.com/in/sehwann/
 - Location: 🇨🇦 Halifax
 - Capacity: 5hr/week
@@ -46,6 +50,7 @@
 
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/yolophg
+- Discord: Helena
 - LinkedIn: https://www.linkedin.com/in/yolophg/
 - Location: 🇨🇦 Toronto
 - Capacity: ?
@@ -56,6 +61,7 @@
 
 - Role: Engineer
 - GitHub: https://github.com/sounmind
+- Discord: Evan
 - LinkedIn: https://www.linkedin.com/in/suhyeong-evan-lee/
 - Location: 🇨🇦 Toronto
 - Capacity: ?
@@ -66,6 +72,7 @@
 
 - Role: Engineer
 - GitHub: https://github.com/bkidea
+- Discord: 선재(Sunjae95)
 - LinkedIn: https://www.linkedin.com/in/daleseo/
 - Location: 🇰🇷
 - Capacity: ?
@@ -76,6 +83,7 @@
 
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/hyoseong1994
+- Discord: hyoseong
 - LinkedIn: https://www.linkedin.com/in/hyoseong1994/
 - Location: 🇰🇷
 - Capacity: ?
@@ -86,6 +94,7 @@
 
 - Role: Engineer
 - GitHub: https://github.com/RiaOh
+- Discord: ria_o
 - LinkedIn: https://www.linkedin.com/in/riaoh/
 - Location: 🇰🇷
 - Capacity: ?
@@ -96,6 +105,7 @@
 
 - Role: Engineer
 - GitHub: https://github.com/pmjuu
+- Discord: Lyla
 - LinkedIn: https://www.linkedin.com/in/lylaminjupark/
 - Location: 🇨🇦 Toronto
 - Capacity: 10hr/week
