@@ -99,3 +99,5 @@
 - LinkedIn: https://www.linkedin.com/in/lylaminjupark/
 - Location: 🇨🇦 Toronto
 - Capacity: ?
+
+> TODO 회의 시간이 조율되면 🇬🇧 런던에서 참여를 원하시는 분들도 추가
