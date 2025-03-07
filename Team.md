@@ -4,7 +4,7 @@
 
 블로그📝 쓰고 유튜브📺 찍는 18년 차 새싹🌱 개발자입니다. 오픈 소스로 디자인 시스템을 만들어보겠다는 무모한 도전을 함께 해주셔서 감사합니다! 🙏 소중한 시간과 재능을 기여해주신 분들께 좋은 경험을 드릴 수 있도록 노력하겠습니다. 🙇 결과 뿐만 아니라 과정도 뜻깊은 프로젝트가 되도록 우리 한 팀이 되어 잘 해보아요! 💪
 
-- Role: 프로젝트 홍보, 후원금 모금, 마음 관리??
+- Role: Engineer (+프로젝트 홍보, 후원금 모금, 마음 관리, what else?)
 - GitHub: https://github.com/DaleSeo
 - Discord: DaleSeo
 - LinkedIn: https://www.linkedin.com/in/daleseo/
