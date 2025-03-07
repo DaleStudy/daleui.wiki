@@ -1,8 +1,8 @@
-- 깃허브 팀: https://github.com/orgs/DaleStudy/teams/daleui
+깃허브 팀: https://github.com/orgs/DaleStudy/teams/daleui
 
 ## 달레
 
-블로그📝 쓰고 유튜브📺 찍는 18년 차 새싹🌱 개발자입니다. 여러분과 오픈 소스 디자인 시스템을 만들고 싶은 꿈이 있습니다. 🙏
+블로그📝 쓰고 유튜브📺 찍는 18년 차 새싹🌱 개발자입니다. 오픈 소스로 디자인 시스템을 만들어보겠다는 무모한 도전에 동참해주셔서 감사합니다! 귀한 시간을 내어 프로젝트에 참여해주신 분들께 좋은 경험을 드릴 수 있도록 최선을 다 하겠습니다. 🙏
 
 - Role: 프로젝트 홍보, 후원금 모금, 마음 관리??
 - GitHub: https://github.com/DaleSeo
@@ -12,7 +12,7 @@
 
 ## 비케이
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Designer
 - GitHub: https://github.com/bkidea
@@ -22,7 +22,7 @@
 
 ## Chuck
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Designer
 - GitHub: https://github.com/graycrisp
@@ -32,7 +32,7 @@
 
 ## Sehwan
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/nhistory
@@ -42,7 +42,7 @@
 
 ## Helena
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/yolophg
@@ -52,7 +52,7 @@
 
 ## Evan
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Engineer
 - GitHub: https://github.com/sounmind
@@ -62,7 +62,7 @@
 
 ## 선재
 
-(간단 소개)
+(하고 싶은 말)
 
 - Role: Engineer
 - GitHub: https://github.com/bkidea
@@ -71,6 +71,9 @@
 - Capacity: ?
 
 ## hyoseong
+
+(하고 싶은 말)
+
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/hyoseong1994
 - LinkedIn: https://www.linkedin.com/in/hyoseong1994/
@@ -78,6 +81,9 @@
 - Capacity: ?
 
 ## 예림
+
+(하고 싶은 말)
+
 - Role: Engineer
 - GitHub: https://github.com/RiaOh
 - LinkedIn: https://www.linkedin.com/in/riaoh/
@@ -85,6 +91,9 @@
 - Capacity: ?
 
 ## Lyla
+
+(하고 싶은 말)
+
 - Role: Engineer
 - GitHub: https://github.com/pmjuu
 - LinkedIn: https://www.linkedin.com/in/lylaminjupark/
