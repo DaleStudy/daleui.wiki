@@ -92,12 +92,12 @@
 
 ## Lyla
 
-(하고 싶은 말)
+한국에서 백엔드 엔지니어로 일하다가 캐나다로 온 Lyla(라일라) 입니다. 사이드 프로젝트들을 진행하다보니 디자인 쪽에도 관심이 생겼어요. 디자인시스템 구성은 처음인데, 많이 배우고 열심히 기여하겠습니다. 잘 부탁드려요! 🙌
 
 - Role: Engineer
 - GitHub: https://github.com/pmjuu
 - LinkedIn: https://www.linkedin.com/in/lylaminjupark/
 - Location: 🇨🇦 Toronto
-- Capacity: ?
+- Capacity: 10hr/week
 
 > TODO 회의 시간이 조율되면 🇬🇧 런던에서 참여를 원하시는 분들도 추가
