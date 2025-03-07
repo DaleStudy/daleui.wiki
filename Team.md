@@ -37,8 +37,8 @@
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/nhistory
 - LinkedIn: https://www.linkedin.com/in/sehwann/
-- Location: 🇨🇦 Halifix
-- Capacity: ?
+- Location: 🇨🇦 Halifax
+- Capacity: 5hr/week
 
 ## Helena
 
