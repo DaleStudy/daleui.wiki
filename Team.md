@@ -79,14 +79,15 @@
 
 ## hyoseong
 
-(하고 싶은 말)
+디자이너겸 프론트엔드 개발자로 일하고 있는 정효성입니다.
+회사에서도 디자인시스템 초기 개발 진행중인데 여기서도 배울 기회가 생겨서 감사합니다. 좋은 협업관계가 되면 좋겠습니다.
 
 - Role: Engineer (+ Designer)
 - GitHub: https://github.com/hyoseong1994
 - Discord: hyoseong
 - LinkedIn: https://www.linkedin.com/in/hyoseong1994/
 - Location: 🇰🇷
-- Capacity: ?
+- Capacity: 6hr/week
 
 ## 예림
 
