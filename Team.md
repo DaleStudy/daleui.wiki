@@ -68,14 +68,16 @@
 
 ## 선재
 
-(하고 싶은 말)
+안녕하세요👋 한국에서 프론트엔드 개발자로 일하고 있는 이선재입니다.
+리더보드 프로젝트에서 많은 경험과 배움을 얻어서 이번 디자인시스템을 만드는 과정이 기대가 되어 참여했습니다! 
+좋은 동료가 되어, 함께 좋은 경험을 하고 성장할 수 있도록 기여하겠습니다.😄
 
 - Role: Engineer
-- GitHub: https://github.com/bkidea
+- GitHub: https://github.com/Sunjae95
 - Discord: 선재(Sunjae95)
-- LinkedIn: https://www.linkedin.com/in/daleseo/
+- LinkedIn: https://www.linkedin.com/in/%EC%84%A0%EC%9E%AC-%EC%9D%B4-8a3697225/
 - Location: 🇰🇷
-- Capacity: ?
+- Capacity: 4hr / week
 
 ## hyoseong
 
