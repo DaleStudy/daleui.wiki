@@ -19,7 +19,7 @@
 - GitHub: https://github.com/bkidea
 - Discord: 비케이
 - LinkedIn: https://www.linkedin.com/in/bkidea/
-- Location: 🇰🇷
+- Location: 🇰🇷 Sanbon
 - Capacity: 5hr/week 
 
 ## Chuck
