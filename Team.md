@@ -94,16 +94,18 @@
 - Location: 🇰🇷
 - Capacity: 6hr/week
 
-## 예림
+## Ria (리아)
 
-(하고 싶은 말)
+안녕하세요! 한국, 서울에서 프론트엔드 주니어 개발자로 일하고 있는 오예림입니다.
+디자인시스템을 경험해본 적이 없는데, 이렇게 좋은 기회로 디자인 시스템을 경험해볼 수 있어서 너무 설렙니다 :)
+같이 잘 지내어 보아요~!
 
 - Role: Engineer
 - GitHub: https://github.com/RiaOh
 - Discord: ria_o
 - LinkedIn: https://www.linkedin.com/in/riaoh/
-- Location: 🇰🇷
-- Capacity: ?
+- Location: 🇰🇷 Seoul
+- Capacity: 8hr/week
 
 ## Lyla
 
