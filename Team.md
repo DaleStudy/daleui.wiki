@@ -13,14 +13,14 @@
 
 ## 비케이
 
-(하고 싶은 말)
+디자인을 합니다. 논리, 편리, 공리
 
 - Role: Designer
 - GitHub: https://github.com/bkidea
 - Discord: 비케이
 - LinkedIn: https://www.linkedin.com/in/bkidea/
 - Location: 🇰🇷
-- Capacity: ?
+- Capacity: 5hr/week 
 
 ## Chuck
 
