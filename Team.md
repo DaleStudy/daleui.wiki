@@ -57,14 +57,16 @@
 
 ## Evan
 
-(하고 싶은 말)
+안녕하세요~ 한국에서 프론트엔드 개발자로 일하다가 지금은 캐나다/토론토에서 풀스택 개발하고 있는 에반입니다.
+각종 달레 스터디의 프로젝트 이곳저곳에 즐겨 참여하고 있습니다.
+디자인 시스템은 이전 회사 다니는 2년 동안 유지보수한 경험이 있습니다.
 
 - Role: Engineer
 - GitHub: https://github.com/sounmind
 - Discord: Evan
 - LinkedIn: https://www.linkedin.com/in/suhyeong-evan-lee/
 - Location: 🇨🇦 Toronto
-- Capacity: ?
+- Capacity: 5hr/week
 
 ## 선재
 
