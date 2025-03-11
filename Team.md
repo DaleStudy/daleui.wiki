@@ -64,7 +64,7 @@
 - Discord: Helena
 - LinkedIn: https://www.linkedin.com/in/yolophg/
 - Location: 🇨🇦 Toronto
-- Capacity: 7hr/week
+- Capacity: 5-7hr/week
 
 ## Evan
 
