@@ -33,6 +33,17 @@
 - Location: 🇨🇦 Vancover
 - Capacity: ?
 
+## Mingu
+
+(하고 싶은 말)
+
+- Role: Designer
+- GitHub: https://github.com/boldkang
+- Discord: ?
+- LinkedIn: https://www.linkedin.com/in/kangmingu/
+- Location: 🇬🇧 London
+- Capacity: ?
+
 ## Sehwan
 
 안녕하세요. 이제 캐나다에서 풀스텍 개발자로 경력 2년이 되어가는 세환입니다. 달레 스터디 1기를 시작으로 홈페이지 디자인, Dale-UI 초기 멤버로 참여하고 있습니다. 한국에서 UX 리서치를 하면서 자연스럽게 더 나은 사용자 경험을 만들어 가는 것에 관심을 갖게 되었고, 이번 프로젝트 참여를 통해 더 깊은 수준으로 디자인 시스템을 이해하고 기여할 수 있기를 기대하고 있습니다.
