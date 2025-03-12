@@ -24,14 +24,14 @@
 
 ## Chuck
 
-(하고 싶은 말)
+현재 캐나다에서 프로덕트 디자이너로 일하고 있습니다. 이전에는 모션/비주얼 디자이너로 일했습니다. Design system with accessibility(a11y, ADA) + Inclusivity 
 
-- Role: Designer
+- Role: Product Designer, Cat father 🏳️‍🌈
 - GitHub: https://github.com/graycrisp
 - Discord: Chuck(척)
 - LinkedIn: https://www.linkedin.com/in/graycrisp/
-- Location: 🇨🇦 Vancover
-- Capacity: ?
+- Location: 🇨🇦 Vancouver
+- Capacity: 4-5hr/week
 
 ## Mingu
 
