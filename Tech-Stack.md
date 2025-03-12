@@ -33,12 +33,16 @@
 - https://vite.dev/
 - Bundler
 
-* HappyDom
-* TestingLibrary
-* Vitest
-* ESLint
-* Prettier
-* GitHub Actions
-* GitHub Projects
-* npm
-* Bun
+## Vitest
+
+## TestingLibrary 
+
+## HappyDom
+
+## ESLint
+
+## Prettier
+
+## GitHub Actions
+
+## Bun
