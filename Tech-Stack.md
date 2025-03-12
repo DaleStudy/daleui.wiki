@@ -8,12 +8,12 @@
 - Renderer
 - 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함
 
-## PandaCSS
+## Panda
 - https://panda-css.com/
 - Styling
 - RSC 호환되는 CSS-in-JS 라이브러리
 
-## Radix Primitives
+## Radix
 - https://www.radix-ui.com/primitives
 - Headless UI components
 - 웹 접근성 준수 및 개발 생산성을 위함
