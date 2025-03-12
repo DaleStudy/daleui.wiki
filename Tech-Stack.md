@@ -1,5 +1,3 @@
-> TODO 각 기술에 대한 부연 설명
-
 ## Figma
 - https://www.figma.com/
 - 디자이너 메인 도구
