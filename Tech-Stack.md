@@ -34,15 +34,23 @@
 - Bundler
 
 ## Vitest
+- http://vitest.dev/
+- Test Runner, Test Matcher
 
-## TestingLibrary 
+## TestingLibrary
+- UI Tests
 
 ## HappyDom
+- Headless DOM
 
 ## ESLint
+- Linter
 
 ## Prettier
+- Formatter
 
 ## GitHub Actions
+- CI/CD
 
 ## Bun
+- Runtime
