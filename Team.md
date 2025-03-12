@@ -35,14 +35,14 @@
 
 ## Mingu
 
-(하고 싶은 말)
+현재 영국에서 디자인을 일하고 있습니다. 관심 있는 주제는 Design System, Data driven design 입니다.
 
 - Role: Designer
 - GitHub: https://github.com/boldkang
 - Discord: MK
 - LinkedIn: https://www.linkedin.com/in/kangmingu/
 - Location: 🇬🇧 London
-- Capacity: ?
+- Capacity: 4-5hr/week
 
 ## Sehwan
 
