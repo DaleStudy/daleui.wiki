@@ -24,7 +24,7 @@
 
 ## Chuck
 
-현재 캐나다에서 프로덕트 디자이너로 일하고 있습니다. 이전에는 모션/비주얼 디자이너로 일했습니다. Design system with accessibility(a11y, ADA) + Inclusivity 
+현재 캐나다에서 프로덕트 디자이너로 일하고 있습니다. 이전에는 모션/비주얼 디자이너로 일했습니다. AI driven, Design system with accessibility(a11y, ADA) + Inclusivity 
 
 - Role: Product Designer, Cat father 🏳️‍🌈
 - GitHub: https://github.com/graycrisp
