@@ -5,13 +5,17 @@
 
 ## React
 - https://react.dev/
-- Renderer
+- UI Renderer
 - 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함 ([참고](https://github.com/DaleStudy/daleui/issues/2))
 
 ## Panda
 - https://panda-css.com/
-- Styling
+- Styling engine
 - RSC 호환되는 CSS-in-JS 라이브러리
+- Tailwind, Vanila Extact, StyleX, React v19 Vanila CSS 등을 고려하였으나 Panda가 현대적인 디자인시스템 만들기 최적이라 판단함
+  - https://github.com/DaleStudy/daleui/issues/5
+  - https://github.com/DaleStudy/daleui/pull/7
+  - https://github.com/DaleStudy/daleui/pull/8
 
 ## Radix
 - https://www.radix-ui.com/primitives
