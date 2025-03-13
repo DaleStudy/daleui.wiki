@@ -6,7 +6,7 @@
 ## React
 - https://react.dev/
 - Renderer
-- 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함
+- 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함 (참고 #2)
 
 ## Panda
 - https://panda-css.com/
