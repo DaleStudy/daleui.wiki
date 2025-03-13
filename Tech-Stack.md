@@ -12,7 +12,7 @@
 - https://panda-css.com/
 - Styling engine
 - RSC 호환되는 CSS-in-JS 라이브러리
-- Tailwind, Vanila Extact, StyleX, React v19 Vanila CSS 등을 고려하였으나 Panda가 현대적인 디자인시스템 만들기 최적이라 판단함
+- Tailwind, Vanila Extact, StyleX, React v19 CSS Scoping 등을 고려하였으나 Panda가 현대적인 디자인시스템 만들기 최적이라 판단함
   - https://github.com/DaleStudy/daleui/issues/5
   - https://github.com/DaleStudy/daleui/pull/7
   - https://github.com/DaleStudy/daleui/pull/8
