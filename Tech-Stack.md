@@ -6,7 +6,9 @@
 ## React
 - https://react.dev/
 - UI Renderer
-- 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함 ([참고](https://github.com/DaleStudy/daleui/issues/2))
+- 모든 프론트엔드 프레임워크에서 사용할 수 있는 Web Components를 깊게 고민하였으나 아직 생태계가 성숙하지 않아서 React로 선회함
+  - https://github.com/DaleStudy/daleui/issues/2
+- 추후 프로젝트가 잘 되면 Web Components, VueJS, Svelte로도 구현해보면 좋을 것 같음
 
 ## Panda
 - https://panda-css.com/
