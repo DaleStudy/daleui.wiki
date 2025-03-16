@@ -1,13 +1,19 @@
 ## PoC
 
-- https://github.com/orgs/DaleStudy/projects/5
-- 팀원 모집 전 최적 기술 스택 선정
+팀원 모집 전 최적 기술 스택 선정 
+
+(프로젝트: https://github.com/orgs/DaleStudy/projects/5)
 
 ## v1.0
 
 달레 스터디를 위한 Opiniated Design System
 
-- https://github.com/orgs/DaleStudy/projects/9
+- 디자인 토큰 정의
+- UI 컴포넌트 디자인
+- React 컴포넌트 API 설계, 구현
+
+(프로젝트: https://github.com/orgs/DaleStudy/projects/9)
+
 - v0.1: https://www.daleui.com/ (About 페이지)
 - v0.2: https://www.dalestudy.com/ (게시판)
 - v0.3: https://www.algodale.com/ (간단한 블로그)
