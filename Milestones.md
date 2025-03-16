@@ -21,7 +21,7 @@
   - v0.3: https://www.algodale.com/ (간단한 블로그)
   - v0.4: https://www.daleseo.com/ (복잡한 블로그)
 
-## v3.0
+## v2.0
 
 누구든지 사용할 수 있는 Cutomizable Design System
 
@@ -29,7 +29,7 @@
 - DaleUI를 범용 디자인시스템으로 진화 또는 범용 디자인 시스템으로 분리
 - 디자인시스템 블로그
 
-## v4.0
+## v3.0
 
 커뮤니티 기반으로 운영되는 Community-driven Design System
 
