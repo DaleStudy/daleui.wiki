@@ -16,8 +16,8 @@
   - React 컴포넌트 API 설계, 구현
 
 - Targets
-  - v0.1: https://www.daleui.com/ (디자인시스템 홈페이지)
-  - v0.2: https://www.dalestudy.com/ (게시판)
+  - v0.1: https://www.daleui.com/ (디자인시스템 홈페이지 - About 페이지 수준)
+  - v0.2: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
   - v0.3: https://www.algodale.com/ (간단한 블로그)
   - v0.4: https://www.daleseo.com/ (복잡한 블로그)
 
