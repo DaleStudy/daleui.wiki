@@ -1,16 +1,30 @@
 ## PoC
 
-- 기술 스택 검증
-
-## v0.1
-
-- Only non-interactive components
-- 목표: About 페이지
-
-## v0.2
-
-- 목표: 로그인/회원가입
+- https://github.com/orgs/DaleStudy/projects/5
+- 팀원 모집 전 최적 기술 스택 선정
 
 ## v1.0
 
-- 목표: 달레UI 홈페이지에 사용할 수 있을 정도의 컴포넌트 확보
+달레 스터디를 위한 Opiniated Design System
+
+- https://github.com/orgs/DaleStudy/projects/9
+- v0.1: https://www.daleui.com/ (About 페이지)
+- v0.2: https://www.dalestudy.com/ (게시판)
+- v0.3: https://www.algodale.com/ (간단한 블로그)
+- v0.4: https://www.daleseo.com/ (복잡한 블로그)
+
+## v3.0
+
+누구든지 사용할 수 있는 Cutomizable Design System
+
+- Theme API, White labeling
+- DaleUI를 범용 디자인시스템으로 진화 또는 범용 디자인 시스템으로 분리
+- 디자인시스템 블로그
+
+## v4.0
+
+커뮤니티 기반으로 운영되는 Community-driven Design System
+
+- Playground
+- AI
+- Web Components, Vue, Svelte, etc
