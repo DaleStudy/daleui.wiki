@@ -15,7 +15,8 @@
    ```sh
    cd path/to/clone-repo
    bun install
-   bun run test
+   bun run dev
+   bun run sb or storybook         # Storybook 실행
 
 ## 코드 기여 가이드
 
@@ -60,16 +61,8 @@
 main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않도록 PR을 올리시면 자동으로 품질 검사가 진행되고 실패할 경우 병합이 불가능합니다.
 각 품질 검사는 개발자가 로컬 환경에서 직접 진행하실 수도 있습니다.
 
-
 ### Formatting
-
 Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
-코드 포멧팅이 깨진 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bun run format:check
-```
-
 VSCode 사용자 분들은 [Pretteir 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
 
 ### Linting
@@ -88,15 +81,6 @@ TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
 
 ```sh
 $ bunx tsc
-```
-
-### Test Coverage
-
-Vitest를 통해서 테스트 커버러지를 검사하고 있습니다.
-테스트 커버리지를 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bun run coverage
 ```
 
 ## 프로젝트 구조
