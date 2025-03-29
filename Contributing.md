@@ -1,8 +1,10 @@
 ## 프로젝트 설정
 
-프로젝트에 기여하고 싶다면 환영합니다! 🎉  
-이 프로젝트는 GitHub **풀 리퀘스트(PR)** 기반으로 기여를 관리합니다.  
-먼저 [GitHub에서 프로젝트를 포크하고 PR을 보내는 방법](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project)을 익혀보세요.
+이 프로젝트에 관심을 가져주셔서 감사합니다. 기여는 언제나 환영입니다! 🎉
+
+본 프로젝트는 GitHub의 **풀 리퀘스트(PR)** 기반으로 기여를 관리하고 있습니다.  
+먼저 [프로젝트를 포크하고 PR을 보내는 방법](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project)을 참고해 주세요.
+
 
 ### 로컬 실행 환경 설정
 
