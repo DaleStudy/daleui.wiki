@@ -86,6 +86,6 @@ KS X OT0003:2022에서 강조된 한국 특화 요구사항을 반영.
 * 개발 및 QA 단계에서 스크린 리더(NVDA, VoiceOver 등)와 키보드 테스트를 병행하세요.
 
 ## 참고 자료
-* [KS X OT0003:2022 문서](http://www.rra.go.kr/)
+* [KS X OT0003:2022 문서](https://kioskui.or.kr/index.do?menu_id=00000975)
 * [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
 * [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
