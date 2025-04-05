@@ -15,7 +15,6 @@
    ```sh
    cd path/to/clone-repo
    bun install
-   bun run dev
    bun run sb or storybook         # Storybook 실행
 
 ## 코드 기여 가이드
