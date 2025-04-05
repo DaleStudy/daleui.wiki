@@ -47,7 +47,7 @@
 [2.2.4 Interruptions (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/interruptions.html) (WCAG 2.2)
  * 타임아웃으로 데이터 손실이 발생하지 않도록 경고를 제공했는가?
 [2.2.6 Timeouts (AAA)](https://www.w3.org/WAI/WCAG22/Understanding/timeouts.html) (WCAG 2.2)
-### 2.3 발작 유발 방지
+### 2.3 광과민성 발작 유발 방지
  * 1초에 3회 이상 깜빡이는 콘텐츠가 없거나, 임계값 이하로 제한했는가?
 [2.3.1 Three Flashes or Below Threshold (A)](https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold.html)
  * 상호작용으로 발생하는 애니메이션을 사용자가 비활성화할 수 있는가?
