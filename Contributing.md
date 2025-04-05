@@ -6,7 +6,7 @@
 먼저 [프로젝트를 포크하고 PR을 보내는 방법](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project)을 참고해 주세요.
 
 
-### 로컬 실행 환경 설정
+## 로컬 실행 환경 설정
 
 1. **[Bun 설치하기](https://bun.sh/docs/installation)**
 2. [프로젝트를 포크하고 PR을 보내는 방법](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project)을 참고해서 리포지토리를 자신의 계정에 포크하고, 클론합니다.
