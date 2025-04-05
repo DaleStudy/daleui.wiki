@@ -9,51 +9,46 @@
 ### 로컬 실행 환경 설정
 
 1. **[Bun 설치하기](https://bun.sh/docs/installation)**
+2. [프로젝트를 포크하고 PR을 보내는 방법](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project)을 참고해서 리포지토리를 자신의 계정에 포크하고, 클론합니다.
+    1. 이 때 [클론한 리포지토리를 업스트림 리포지토리와 동기화하는 설정](https://docs.github.com/ko/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#configuring-git-to-sync-your-fork-with-the-upstream-repository)을 함꼐 적용하면 기여에 용이합니다.
+3. 터미널에서 아래 명령어를 실행합니다:
 
-2. 터미널에서 아래 명령어를 실행합니다:
+```sh
+cd path/to/clone-repo
+bun install
 
-   ```sh
-   cd path/to/clone-repo
-   bun install
-   bun run sb or storybook         # Storybook 실행
+# Storybook 실행
+bun run sb # or bun run storybook
+```
 
 ## 코드 기여 가이드
 
-### 외부 기여자 (달레 스터디 외부 인원)
+1. [이슈 페이지](https://github.com/DaleStudy/daleui/issues)에서 해결하고자 하는 이슈를 선택하거나, 직접 이슈를 생성합니다.
 
-- [이슈 페이지](https://github.com/DaleStudy/daleui/issues)에서 해결하고자 하는 이슈를 선택하거나, 직접 이슈를 생성합니다.
+2. **프로젝트 설정**  
+    - 먼저 [프로젝트 설정 가이드](#프로젝트-설정)를 완료합니다.
 
-### 내부 기여자 (달레 스터디 구성원)
+3. **브랜치 생성** ([참고](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project#creating-a-branch-to-work-on))
+    - 포크받은 리포지토리의 `main` 브랜치에서 새로운 **feature 브랜치**를 생성합니다.  
+    - 브랜치 이름에는 `-`, `_` 외의 **특수문자 사용은 제한**됩니다.  
+    [참고 이슈](https://github.com/DaleStudy/daleui/issues/78#issuecomment-2753078560)
 
-- [프로젝트 보드](https://github.com/orgs/DaleStudy/projects/9)에서 `To Do` 상태의 티켓을 선택해 본인에게 할당합니다.
+4. **기능 구현 및 커밋**  ([참고](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project#making-and-pushing-changes))
+    - 브랜치 내에서 소스 코드를 수정하고 커밋합니다.
+    - 변경이 모두 완료되면 포크받은 리포지토리의 브랜치를 푸시합니다.
 
-### 기여 절차
+5. **테스트 작성**
+    - 기여한 코드가 정상적으로 동작하는지 확인할 수 있는 테스트 코드를 작성합니다.
 
-1. **프로젝트 설정**  
-   - 먼저 [프로젝트 설정 가이드](#프로젝트-설정)를 완료합니다.
+6. **PR 생성**  ([참고](https://docs.github.com/ko/get-started/exploring-projects-on-github/contributing-to-a-project#making-a-pull-request))
+    - `https://github.com/<your_username>/daleui/pulls` 에서 새로운 PR을 생성합니다.
+    - PR 템플릿에 따라서 변경 사항에 대한 설명을 작성하고, 해결하려는 이슈를 연결하고, PR을 생성합니다.
 
-2. **브랜치 생성**  
-   - `main` 브랜치에서 새로운 **feature 브랜치**를 생성합니다.  
-   - 브랜치 이름에는 `-`, `_` 외의 **특수문자 사용은 제한**됩니다.  
-     [참고 이슈](https://github.com/DaleStudy/daleui/issues/78#issuecomment-2753078560)
-
-3. **기능 구현 및 커밋**  
-   - 브랜치 내에서 소스 코드를 수정하고 커밋합니다.
-
-4. **테스트 작성**  
-   - 기여한 코드가 정상적으로 동작하는지 확인할 수 있는 테스트 코드를 작성합니다.
-
-5. **PR 생성**  
-   - [Pull Requests 페이지](https://github.com/DaleStudy/daleui/pulls)에서 새로운 PR을 생성합니다.  
-   - PR이 등록된 이슈와 연관되어 있다면, PR 생성 후 오른쪽 사이드바의 `Development` 항목에서 해당 이슈를 선택해 연결해주세요.
-
-   ![PR 이슈 연결 예시](https://github.com/user-attachments/assets/9c5a398f-531c-4a66-8720-e43f0c5b968f)
-
-6. **PR 리뷰 및 병합**  
-   - 최소 한 명 이상의 관리자가 PR을 검토하고 코멘트를 남깁니다.  
-   - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청합니다.  
-   - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합됩니다.  
-   - 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
+7. **PR 리뷰 및 병합**  
+    - 최소 한 명 이상의 관리자가 PR을 검토하고 코멘트를 남깁니다.  
+    - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청합니다.  
+    - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합됩니다.  
+    - 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
 
 ## 품질 검사
 
