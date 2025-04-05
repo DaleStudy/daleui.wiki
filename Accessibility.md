@@ -130,5 +130,6 @@ KS X OT0003:2022에서 강조된 한국 특화 요구사항을 반영.
 
 ## 참고 자료
 * [KS X OT0003:2022 문서](https://kioskui.or.kr/index.do?menu_id=00000975)
+* [KRDS(범정부UI/UX 디자인 시스템)](https://www.figma.com/community/file/1452915208095182951) 
 * [WCAG 2.1](https://www.w3.org/TR/WCAG21/)
 * [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
