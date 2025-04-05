@@ -1,7 +1,7 @@
 # 웹 접근성
 이 위키 문서는 "KS X OT0003:2022 - 한국형 웹 콘텐츠 접근성 지침 2.2"를 기반으로 Daleui 디자인 시스템을 설계하고 검토할 때 사용해야 하는 접근성 체크리스트입니다. 모든 UI 컴포넌트, 콘텐츠, 상호작용 요소가 장애인 및 비장애인 모두에게 동등한 접근성을 제공하도록 보장하는 것을 목표로 합니다.
 
-## 1. 인지 가능성 (Perceivable)
+## 1. 인식의 용이성 (Perceivable)
 사용자가 콘텐츠를 인지할 수 있도록 시각, 청각, 촉각 등 다양한 감각을 고려한 설계.
 
 ### 1.1 텍스트 대체 제공
@@ -28,7 +28,7 @@
  * 색상만으로 정보를 전달하지 않았는가?
 [1.4.1 Use of Color (A)](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html)
 
-## 2. 운영 가능성 (Operable)
+## 2. 운용의 용이성 (Operable)
 사용자가 인터페이스를 쉽게 조작할 수 있도록 설계.
 
 ### 2.1 키보드 접근성
@@ -77,7 +77,7 @@
  * 모션 기반 입력(예: 흔들기)이 필수가 아닌 선택 사항인가?
 [2.5.4 Motion Actuation (A)](https://www.w3.org/WAI/WCAG21/Understanding/motion-actuation.html)
 
-## 3. 이해 가능성 (Understandable)
+## 3. 이해의 용이성 (Understandable)
 사용자가 콘텐츠와 인터페이스를 쉽게 이해할 수 있도록 설계.
 
 ### 3.1 가독성
