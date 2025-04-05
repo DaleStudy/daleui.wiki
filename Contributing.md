@@ -98,10 +98,6 @@ $ bunx tsc
 - 테스트 파일은 별도의 디렉토리에 중앙화 하지 않고 애플리케이션 파일 바로 옆에 둡니다.
 - 단순한 테스트 구조를 위해서 테스트 대상 모듈의 구조가 복잡하지 않다면 `describer()-it()` 대신에 `test()`를 씁니다.
 
-## 컨벤션
-
-- 함수를 작성할 때는 가급적 화살표 문법보다는 `function` 키워드를 사용하기
-
 ## 관련 링크
 
 - https://github.com/DaleStudy/leaderboard/pull/18#pullrequestreview-2377895806
