@@ -74,7 +74,7 @@ main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않�
 
 ### Formatting
 Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
-VSCode 사용자 분들은 [Pretteir 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
+VSCode 사용자 분들은 [Prettier 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
 
 ### Linting
 
