@@ -78,7 +78,7 @@ VSCode 사용자 분들은 [Pretteir 익스텐션](https://marketplace.visualstu
 
 ### Linting
 
-ESLint를 통해서 잠재적인 문제를 발견하고 보범 사례를 따르고 있습니다.
+ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르고 있습니다.
 린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
 
 ```sh
