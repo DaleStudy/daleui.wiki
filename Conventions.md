@@ -40,4 +40,6 @@
 
 - 테스트 파일은 별도의 디렉토리에 중앙화 하지 않고 애플리케이션 파일 바로 옆에 둡니다.
 - 단순한 테스트 구조를 위해서 테스트 대상 모듈의 구조가 복잡하지 않다면 `describe()-it()` 대신에 `test()`를 씁니다.
+- 이벤트를 발생시킬 때는 `fireEvent` 대신에 `@testing-library/user-event` 패키지를 사용해 주세요. 브라우저 입장이 아닌 사용자 입장에서 테스트를 작성하기 위함입니다.
+  - 관련 논의: https://github.com/DaleStudy/daleui/pull/170#discussion_r2057064150
 
