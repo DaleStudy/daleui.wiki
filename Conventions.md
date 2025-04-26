@@ -43,3 +43,7 @@
 - 이벤트를 발생시킬 때는 `fireEvent` 대신에 `@testing-library/user-event` 패키지를 사용해 주세요. 브라우저 입장이 아닌 사용자 입장에서 테스트를 작성하기 위함입니다.
   - 관련 논의: https://github.com/DaleStudy/daleui/pull/170#discussion_r2057064150
 
+## 의존성
+
+- Dependabot이 올린 PR을 반드시 PR 코멘트를 통해서 Dependabot에게 원하시는 작업을 시켜주세요. 직접 수정하시면 Dependabot은 해당 PR을 더 이상 자동으로 관리해주지 않습니다.
+
