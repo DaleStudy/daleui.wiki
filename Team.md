@@ -40,7 +40,6 @@
 - Role: Designer
 - GitHub: https://github.com/boldkang
 - Discord: MK
-- LinkedIn: https://www.linkedin.com/in/kangmingu/
 - Location: 🇬🇧 London
 - Capacity: 4-5hr/week
 
