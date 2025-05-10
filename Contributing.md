@@ -14,9 +14,13 @@
 3. 터미널에서 아래 명령어를 실행합니다:
 
 ```sh
-cd path/to/clone-repo
+cd path/to/daleui
+#  의존성 설치
 bun install
 
-# Storybook 실행
+# Storybook 실행 (디자인 시스템 기여 시)
 bun run sb # or bun run storybook
+
+# 마케팅 웹사이트 실행 (마케팅 웹사이트 기여 시)
+bun run dev
 ```
