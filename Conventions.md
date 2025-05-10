@@ -1,25 +1,5 @@
 코드 리뷰를 하면서 팀원 간에 합의한 개발 관습을 문서화합니다. 항상 최신의 상태를 유지하기 위해서 팀원 모두 노력해주셨으면 좋겠습니다.
 
-## 프로젝트 설정
-
-### 로컬 실행 환경 설정
-
-1. **[Bun 설치하기](https://bun.sh/docs/installation)**
-2. 리포지토리 관리자에게 초대를 요청하고 권한을 획득한 이후, 리포지토리를 클론합니다.
-3. 터미널에서 아래 명령어를 실행합니다:
-
-```sh
-cd path/to/clone-repo
-#  의존성 설치
-bun install
-
-# Storybook 실행 (디자인 시스템 기여 시)
-bun run sb # or bun run storybook
-
-# 마케팅 웹사이트 실행 (마케팅 웹사이트 기여 시)
-bun run dev
-```
-
 ## 코드 기여 가이드
 
 1. [프로젝트 보드](https://github.com/orgs/DaleStudy/projects/9)에서 `To Do` 상태의 티켓을 선택하고 본인에게 할당합니다.
@@ -48,37 +28,6 @@ bun run dev
     - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청합니다.  
     - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합됩니다.  
     - 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
-
-
-
-## 품질 검사
-
-main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않도록 PR을 올리시면 자동으로 품질 검사가 진행되고 실패할 경우 병합이 불가능합니다.
-각 품질 검사는 개발자가 로컬 환경에서 직접 진행하실 수도 있습니다.
-
-### Formatting
-Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
-VSCode 사용자 분들은 [Prettier 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
-
-[Prettier options](https://prettier.io/docs/options) 는 기본 설정값으로 해주시길 바랍니다.
-
-### Linting
-
-ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르고 있습니다.
-린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bun run lint
-```
-
-### Type Checking
-
-TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
-타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bunx tsc
-```
 
 ## 프로젝트 구조
 
@@ -133,3 +82,31 @@ $ bunx tsc
 - Dependabot이 올린 PR을 늦지 않게 검토 및 병합하고 새로운 버전이 일으키는 breaking changes를 대응하는 작업은 팀 개발자 모두의 공동 책임입니다.
 - Dependabot이 올린 PR을 반드시 PR 코멘트를 통해서 Dependabot에게 원하시는 작업을 시켜주세요. 직접 수정하시면 Dependabot은 해당 PR을 더 이상 자동으로 관리해주지 않습니다.
 
+## 품질 검사
+
+main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않도록 PR을 올리시면 자동으로 품질 검사가 진행되고 실패할 경우 병합이 불가능합니다.
+각 품질 검사는 개발자가 로컬 환경에서 직접 진행하실 수도 있습니다.
+
+### Formatting
+Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
+VSCode 사용자 분들은 [Prettier 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
+
+[Prettier options](https://prettier.io/docs/options) 는 기본 설정값으로 해주시길 바랍니다.
+
+### Linting
+
+ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르고 있습니다.
+린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
+
+```sh
+$ bun run lint
+```
+
+### Type Checking
+
+TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
+타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
+
+```sh
+$ bunx tsc
+```
