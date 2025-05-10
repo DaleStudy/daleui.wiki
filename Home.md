@@ -10,6 +10,7 @@
 - [Mission](https://github.com/DaleStudy/daleui/wiki/Mission)
 - [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
 - [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
+- [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
 
 ---
 
