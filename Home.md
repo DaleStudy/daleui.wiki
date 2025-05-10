@@ -5,6 +5,7 @@
 - 코드에 코멘트로 남기기는 애매하고 공식 문서에 넣기에도 그닥 도움이 되지 않을 것 같은 애매한 정보들은 위키에 작성해두시면 딱입니다.
 - 위키는 팀원 누구나 자유롭게 부담없이 페이지를 추가, 편집, 삭제할 수 있는 공간입니다. 개인적으로 노트를 남기기 보다는 최대한 위키를 통해서 팀 차원에서 공유해주세요.
 
+목차
 
 - [Mission](https://github.com/DaleStudy/daleui/wiki/Mission)
 - [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
