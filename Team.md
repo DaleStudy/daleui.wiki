@@ -33,7 +33,7 @@
 - Location: 🇨🇦 Vancouver
 - Capacity: 4-5hr/week
 
-## Mingu
+## MK
 
 현재 영국에서 디자인을 일하고 있습니다. 관심 있는 주제는 Design System, Data driven design 입니다.
 
