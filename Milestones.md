@@ -35,4 +35,5 @@
 
 - Playground
 - AI
+- Courses
 - Web Components, Vue, Svelte, etc
