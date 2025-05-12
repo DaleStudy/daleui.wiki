@@ -22,16 +22,7 @@
 - Location: 🇰🇷 Sanbon
 - Capacity: 5hr/week 
 
-## Chuck
 
-현재 캐나다에서 프로덕트 디자이너로 일하고 있습니다. 이전에는 모션/비주얼 디자이너로 일했습니다. AI driven, Design system with accessibility(a11y, ADA) + Inclusivity 
-
-- Role: Product Designer, Cat father 🏳️‍🌈
-- GitHub: https://github.com/graycrisp
-- Discord: Chuck(척)
-- LinkedIn: https://www.linkedin.com/in/graycrisp/
-- Location: 🇨🇦 Vancouver
-- Capacity: 4-5hr/week
 
 ## MK
 
@@ -117,6 +108,10 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 8hr/week
 
+---
+# 과거 팀원
+
+
 ## Lyla
 
 한국에서 백엔드 엔지니어로 일하다가 캐나다로 온 Lyla(라일라) 입니다. 사이드 프로젝트들을 진행하다보니 디자인 쪽에도 관심이 생겼어요. 디자인시스템 구성은 처음인데, 많이 배우고 열심히 기여하겠습니다. 잘 부탁드려요! 🙌
@@ -128,4 +123,13 @@
 - Location: 🇨🇦 Toronto
 - Capacity: 10hr/week
 
-> TODO 회의 시간이 조율되면 🇬🇧 런던에서 참여를 원하시는 분들도 추가
+## Chuck
+
+현재 캐나다에서 프로덕트 디자이너로 일하고 있습니다. 이전에는 모션/비주얼 디자이너로 일했습니다. AI driven, Design system with accessibility(a11y, ADA) + Inclusivity 
+
+- Role: Product Designer, Cat father 🏳️‍🌈
+- GitHub: https://github.com/graycrisp
+- Discord: Chuck(척)
+- LinkedIn: https://www.linkedin.com/in/graycrisp/
+- Location: 🇨🇦 Vancouver
+- Capacity: 4-5hr/week
