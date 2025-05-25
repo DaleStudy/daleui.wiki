@@ -11,6 +11,8 @@
 - [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
 - [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
 - [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
+- [Onboarding](https://github.com/DaleStudy/daleui/wiki/Onboarding)
+- [Offboarding](https://github.com/DaleStudy/daleui/wiki/Offboarding)
 
 ---
 
