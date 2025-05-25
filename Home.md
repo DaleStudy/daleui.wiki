@@ -7,12 +7,12 @@
 
 ## 주요 페이지
 
-- [Mission](https://github.com/DaleStudy/daleui/wiki/Mission)
-- [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
-- [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
-- [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
-- [Onboarding](https://github.com/DaleStudy/daleui/wiki/Onboarding)
-- [Offboarding](https://github.com/DaleStudy/daleui/wiki/Offboarding)
+- 미션/핵심가치: [Mission](https://github.com/DaleStudy/daleui/wiki/Mission)
+- 목표: [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
+- 규범/규칙: [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
+- 컨벤션: [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
+- 온보딩: [Onboarding](https://github.com/DaleStudy/daleui/wiki/Onboarding)
+- 오프보딩: [Offboarding](https://github.com/DaleStudy/daleui/wiki/Offboarding)
 
 ---
 
