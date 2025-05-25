@@ -12,6 +12,10 @@ TODO
 
 달레나 민구 통해서 권한 얻기
 
+폰트 다운로드
+- 프리텐다드: https://cactus.tistory.com/306
+- JetBrains Mono: https://www.jetbrains.com/lp/mono/
+
 ## Chromatic
 
 TODO
