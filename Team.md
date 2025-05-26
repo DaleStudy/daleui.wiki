@@ -11,19 +11,6 @@
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
 
-## 비케이
-
-디자인을 합니다. 논리, 편리, 공리
-
-- Role: Designer
-- GitHub: https://github.com/bkidea
-- Discord: 비케이
-- LinkedIn: https://www.linkedin.com/in/bkidea/
-- Location: 🇰🇷 Sanbon
-- Capacity: 5hr/week 
-
-
-
 ## MK
 
 현재 영국에서 디자인을 일하고 있습니다. 관심 있는 주제는 Design System, Data driven design 입니다.
@@ -133,3 +120,14 @@
 - LinkedIn: https://www.linkedin.com/in/graycrisp/
 - Location: 🇨🇦 Vancouver
 - Capacity: 4-5hr/week
+
+## 비케이
+
+디자인을 합니다. 논리, 편리, 공리
+
+- Role: Designer
+- GitHub: https://github.com/bkidea
+- Discord: 비케이
+- LinkedIn: https://www.linkedin.com/in/bkidea/
+- Location: 🇰🇷 Sanbon
+- Capacity: 5hr/week 
