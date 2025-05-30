@@ -31,10 +31,10 @@
 
 6. **PR 생성**
   - [Pull Requests 페이지](https://github.com/DaleStudy/daleui/pulls)에서 새로운 PR을 생성합니다.  
-  - PR의 제목과 설명은 가급적 한국어로 작성해주세요.
+  - PR의 제목과 설명은 가급적 한국어로 작성해주세요. 이슈 제목과 일치해주면 나중에 찾기가 편합니다.
   - PR이 등록된 이슈와 연관되어 있다면, PR 생성 후 오른쪽 사이드바의 `Development` 항목에서 해당 이슈를 선택해 연결해주세요.
 
-      <img src="https://github.com/user-attachments/assets/9c5a398f-531c-4a66-8720-e43f0c5b968f" alt="PR 이슈 연결 예시" width="400">
+  <img src="https://github.com/user-attachments/assets/9c5a398f-531c-4a66-8720-e43f0c5b968f" alt="PR 이슈 연결 예시" width="400">
 
 7. **PR 리뷰 및 병합**  
   - 최소 한 명 이상의 관리자가 PR을 검토하고 코멘트를 남깁니다.  
