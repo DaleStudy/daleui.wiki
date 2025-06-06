@@ -9,6 +9,7 @@
 
 - 미션/핵심가치: [Mission](https://github.com/DaleStudy/daleui/wiki/Mission)
 - 목표: [Golas](https://github.com/DaleStudy/daleui/wiki/Goals)
+- 코어 팀: [Teams](https://github.com/DaleStudy/daleui/wiki/Teams)
 - 규범/규칙: [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
 - 컨벤션: [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
 - 온보딩: [Onboarding](https://github.com/DaleStudy/daleui/wiki/Onboarding)
