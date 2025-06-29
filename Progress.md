@@ -1,23 +1,24 @@
 ## 토큰
-- [x] Borders|✅
-- [x] Colors|✅
-- [x] Typography|✅
-- [x] Radii|✅
-- [x] Spacing|✅
+- [x] Borders
+- [x] Colors
+- [ ] Iconography (보류)
+- [x] Radii
+- [x] Spacing
+- [x] Typography
+- [ ] Sizing (보류)
 
-컴포넌트|상태
--|-
-Button|⚠️
-Checkbox|⚠️
-Heading|🧑‍💻
-Icon|🧑‍💻
-Label|❌
-Link|🧑‍💻
-RadioGroup|⚠️
-Tag|❌
-Text|⚠️
-TextInput|⚠️
-PasswordInput|
+## 컴포넌트
+- [ ] Button (임시 구현)
+- [ ] Checkbox (임시 구현)
+- [ ] Heading (개발 중)
+- [ ] Icon (개발 중)
+- [ ] Label
+- [ ] Link (개발 중)
+- [ ] RadioGroup (임시 구현)
+- [ ] Tag (개발 중)
+- [ ] Text (임시 구현)
+- [ ] TextInput (개발 중)
+- [ ] PasswordInput (개발 중)
 
 웹사이트|상태
 -|-
