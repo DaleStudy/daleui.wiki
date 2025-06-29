@@ -20,13 +20,12 @@
 - [ ] TextInput (개발 중)
 - [ ] PasswordInput (개발 중)
 
-웹사이트|상태
--|-
-daleui.com|⚠️
-dalestudy.com|❌
-www.algodale.com|❌
-www.daleseo.com|❌
-
+## 웹사이트
+- [ ] daleui.com (임시 구현)
+- [ ] www.dalestudy.com
+- [ ] leaderboard.dalestudy.com
+- [ ] algodale.com
+- [ ] daleseo.com
 
 ---
 
