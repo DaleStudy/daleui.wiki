@@ -1,3 +1,35 @@
+토큰|상태
+-|-
+Borders|✅
+Colors|✅
+Typography|✅
+Radii|✅
+Spacing|✅
+
+컴포넌트|상태
+-|-
+Button|⚠️
+Checkbox|⚠️
+Heading|🧑‍💻
+Icon|🧑‍💻
+Label|❌
+Link|🧑‍💻
+RadioGroup|⚠️
+Tag|❌
+Text|⚠️
+TextInput|⚠️
+PasswordInput|
+
+웹사이트|상태
+-|-
+daleui.com|⚠️
+dalestudy.com|❌
+www.algodale.com|❌
+www.daleseo.com|❌
+
+
+---
+
 ## PoC
 
 (프로젝트: https://github.com/orgs/DaleStudy/projects/5)
