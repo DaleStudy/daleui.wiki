@@ -1,10 +1,9 @@
-토큰|상태
--|-
-Borders|✅
-Colors|✅
-Typography|✅
-Radii|✅
-Spacing|✅
+## 토큰
+- [x] Borders|✅
+- [x] Colors|✅
+- [x] Typography|✅
+- [x] Radii|✅
+- [x] Spacing|✅
 
 컴포넌트|상태
 -|-
