@@ -20,8 +20,6 @@
 - Targets
   - v0.1: https://www.daleui.com/ (디자인시스템 홈페이지 - About 페이지 수준)
   - v0.2: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
-  - v0.3: https://www.algodale.com/ (간단한 블로그)
-  - v0.4: https://www.daleseo.com/ (복잡한 블로그)
 
 ## v2.0
 
@@ -30,6 +28,10 @@
 - Theme API, White labeling
 - DaleUI를 범용 디자인시스템으로 진화 또는 범용 디자인 시스템으로 분리
 - 디자인시스템 블로그
+
+- Targets
+  - v1.1: https://www.algodale.com/ (간단한 블로그)
+  - v1.2: https://www.daleseo.com/ (복잡한 블로그)
 
 ## v3.0
 
