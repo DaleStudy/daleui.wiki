@@ -9,14 +9,14 @@
 
 ## 컴포넌트
 - [ ] Button (임시 구현)
-- [ ] Checkbox (임시 구현)
-- [ ] Heading (개발 중)
-- [ ] Icon (개발 중)
-- [ ] Label
-- [ ] Link (개발 중)
-- [ ] RadioGroup (임시 구현)
+- [x] Checkbox (임시 구현)
+- [x] Heading (개발 중)
+- [x] Icon (개발 중)
+- [ ] Label (개발 중)
+- [x] Link
+- [x] RadioGroup (임시 구현)
 - [ ] Tag (개발 중)
-- [ ] Text (임시 구현)
+- [x] Text (임시 구현)
 - [ ] TextInput (개발 중)
 - [ ] PasswordInput (개발 중)
 
