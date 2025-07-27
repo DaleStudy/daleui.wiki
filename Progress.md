@@ -8,13 +8,14 @@
 - [ ] Sizing (보류)
 
 ## 컴포넌트
-- [ ] Button (임시 구현)
+- [x] Button (임시 구현)
 - [x] Checkbox (임시 구현)
 - [x] Heading (개발 중)
 - [x] Icon (개발 중)
 - [ ] Label (개발 중)
 - [x] Link
 - [x] RadioGroup (임시 구현)
+- [ ] Select
 - [ ] Tag (개발 중)
 - [x] Text (임시 구현)
 - [ ] TextInput (개발 중)
