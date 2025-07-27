@@ -4,7 +4,7 @@
 
 (프로젝트: https://github.com/orgs/DaleStudy/projects/5)
 
-팀원 모집 전 최적 기술 스택 선정 
+팀원 모집 전 최적 기술 조사 및 스택 선정 
 
 ## v1.0
 
