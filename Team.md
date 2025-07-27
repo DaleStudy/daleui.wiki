@@ -96,10 +96,36 @@
 - Capacity: 8hr/week
 
 ## 살미
+반갑습니다! 🙌
+
+- Role: Engineer
+- GitHub: 
+- Discord: 
+- LinkedIn: 
+- Location: 
+- Capacity: /week
 
 ## 은지
 
+반갑습니다! 🙌
+
+- Role: Engineer
+- GitHub: 
+- Discord: 
+- LinkedIn: 
+- Location: 
+- Capacity: /week
+
 ## 한샘
+
+반갑습니다! 🙌
+
+- Role: Engineer
+- GitHub: 
+- Discord: 
+- LinkedIn: 
+- Location: 
+- Capacity: /week
 
 ---
 # 과거 팀원
