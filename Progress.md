@@ -1,34 +1,4 @@
-## 토큰
-- [x] Borders
-- [x] Colors
-- [ ] Iconography (보류)
-- [x] Radii
-- [x] Spacing
-- [x] Typography
-- [ ] Sizing (보류)
-
-## 컴포넌트
-- [x] Button (임시 구현)
-- [x] Checkbox (임시 구현)
-- [x] Heading (개발 중)
-- [x] Icon (개발 중)
-- [ ] Label (개발 중)
-- [x] Link
-- [x] RadioGroup (임시 구현)
-- [ ] Select
-- [ ] Tag (개발 중)
-- [x] Text (임시 구현)
-- [ ] TextInput (개발 중)
-- [ ] PasswordInput (개발 중)
-
-## 웹사이트
-- [ ] daleui.com (임시 구현)
-- [ ] www.dalestudy.com
-- [ ] leaderboard.dalestudy.com
-- [ ] algodale.com
-- [ ] daleseo.com
-
----
+# Milestones
 
 ## PoC
 
@@ -69,3 +39,35 @@
 - AI
 - Courses
 - Web Components, Vue, Svelte, etc
+
+# Progress
+
+## 토큰
+- [x] Borders
+- [x] Colors
+- [ ] Iconography (보류)
+- [x] Radii
+- [x] Spacing
+- [x] Typography
+- [ ] Sizing (보류)
+
+## 컴포넌트
+- [x] Button (임시 구현)
+- [x] Checkbox (임시 구현)
+- [x] Heading (개발 중)
+- [x] Icon (개발 중)
+- [ ] Label (개발 중)
+- [x] Link
+- [x] RadioGroup (임시 구현)
+- [ ] Select
+- [ ] Tag (개발 중)
+- [x] Text (임시 구현)
+- [ ] TextInput (개발 중)
+- [ ] PasswordInput (개발 중)
+
+## 웹사이트
+- [ ] daleui.com (임시 구현)
+- [ ] www.dalestudy.com
+- [ ] leaderboard.dalestudy.com
+- [ ] algodale.com
+- [ ] daleseo.com
