@@ -95,6 +95,12 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 8hr/week
 
+## 살미
+
+## 은지
+
+## 한샘
+
 ---
 # 과거 팀원
 
