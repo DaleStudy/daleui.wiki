@@ -10,7 +10,7 @@
 
 (프로젝트: https://github.com/orgs/DaleStudy/projects/9)
 
-달레 스터디를 위한 Opiniated Design System
+달레 스터디에 특화된 디자인 시스템 (Opiniated Design System)
 
 - Features
   - 디자인 토큰 정의 
@@ -23,10 +23,10 @@
 
 ## v2.0
 
-누구든지 사용할 수 있는 Cutomizable Design System
+한국어 환경에 최적화된 접근성 높은 오픈소스 디자인 시스템 (Cutomizable Design System)
 
-- Theme API, White labeling
 - DaleUI를 범용 디자인시스템으로 진화 또는 범용 디자인 시스템으로 분리
+- Theme API, White labeling
 - 디자인시스템 블로그
 
 - Targets
@@ -35,7 +35,7 @@
 
 ## v3.0
 
-커뮤니티 기반으로 운영되는 Community-driven Design System
+커뮤니티 기반으로 지속가능한 형태로 운영되는 한국 대표 디자인 시스템 (Community-driven Design System)
 
 - Playground
 - AI
