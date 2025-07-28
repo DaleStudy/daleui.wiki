@@ -118,14 +118,14 @@
 
 ## 한샘
 
-반갑습니다! 🙌
+안녕하세요. 한국에서 프론트엔드 개발자로 일하고 있는 소한샘입니다. 디자인 시스템과 좋은 협업 문화에 관심이 많은데 좋은 기회가 생겨 기쁩니다. 많이 배우고 지식을 공유하는 관계가 되면 좋겠습니다. 잘 부탁드립니다~
 
 - Role: Engineer
-- GitHub: 
-- Discord: 
-- LinkedIn: 
-- Location: 
-- Capacity: /week
+- GitHub: https://github.com/Hecklebot
+- Discord: 소한샘
+- LinkedIn: https://www.linkedin.com/in/%ED%95%9C%EC%83%98-%EC%86%8C-a48012214/
+- Location: KR
+- Capacity: 5 hr/week
 
 ---
 # 과거 팀원
