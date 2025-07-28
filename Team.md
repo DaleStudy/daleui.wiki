@@ -67,7 +67,7 @@
 - GitHub: https://github.com/Sunjae95
 - Discord: 선재(Sunjae95)
 - LinkedIn: https://www.linkedin.com/in/%EC%84%A0%EC%9E%AC-%EC%9D%B4-8a3697225/
-- Location: 🇰🇷
+- Location: 🇰🇷 Seoul
 - Capacity: 4hr / week
 
 ## hyoseong
@@ -79,7 +79,7 @@
 - GitHub: https://github.com/hyoseong1994
 - Discord: hyoseong
 - LinkedIn: https://www.linkedin.com/in/hyoseong1994/
-- Location: 🇰🇷
+- Location: 🇰🇷 Seoul
 - Capacity: 6hr/week
 
 ## Ria (리아)
@@ -126,7 +126,7 @@
 - GitHub: https://github.com/Hecklebot
 - Discord: 소한샘
 - LinkedIn: https://www.linkedin.com/in/%ED%95%9C%EC%83%98-%EC%86%8C-a48012214/
-- Location: KR
+- Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
 ---
