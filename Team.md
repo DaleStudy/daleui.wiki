@@ -110,11 +110,11 @@
 반갑습니다! 🙌
 
 - Role: Engineer
-- GitHub: 
-- Discord: 
-- LinkedIn: 
-- Location: 
-- Capacity: /week
+- GitHub: https://github.com/y00eunji
+- Discord: y00eunji
+- LinkedIn: https://www.linkedin.com/in/y00eunji/
+- Location: 🇰🇷 Seoul
+- Capacity: 5hr/week
 
 ## 한샘
 
