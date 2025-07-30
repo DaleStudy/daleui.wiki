@@ -96,14 +96,15 @@
 - Capacity: 8hr/week
 
 ## 살미
-반갑습니다! 🙌
+반갑습니다! 한국, 서울에서 프론트엔드 및 백엔드 개발자로 5년 정도 일한 살미입니다. 현재는 퇴사하고 좀 휴식기를 가지고 있습니다.
+오픈소스 프로젝트에 드디어 참여할 수 있게 되어 영광이네요. 좋은 경험이 되면 좋겠습니다!
 
 - Role: Engineer
-- GitHub: 
-- Discord: 
-- LinkedIn: 
-- Location: 
-- Capacity: /week
+- GitHub: https://github.com/Lustellz
+- Discord: Lustellz(살미)
+- LinkedIn: https://www.linkedin.com/in/tasha0417/
+- Location: 🇰🇷 Seoul
+- Capacity: 5 - 10hr/week
 
 ## 은지
 
