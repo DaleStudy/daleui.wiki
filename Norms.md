@@ -70,4 +70,4 @@
 - **목적:** GitHub에서 팀원 멘션을 더 쉽게 하기 위함입니다.
 - **방법:** GitHub 닉네임에 디스코드에서 사용하는 닉네임을 함께 표기해 주세요.
   - 예시: sounmind(닉네임이 없거나 다른 경우) → sounmind(Evan)
-<img width="1310" height="552" alt="image" src="https://github.com/user-attachments/assets/534d2582-b53c-46ba-b960-48f66ac09b3d" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/534d2582-b53c-46ba-b960-48f66ac09b3d" />
