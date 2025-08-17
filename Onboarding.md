@@ -2,7 +2,7 @@
 
 ## GitHub
 
-TBD
+- https://github.com/orgs/DaleStudy/teams/daleui 팀에 초대
 
 ## Discord
 
