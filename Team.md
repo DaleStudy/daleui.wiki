@@ -130,6 +130,21 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
+## Aka (아카)
+
+안녕하세요! 한국에서 프론트엔드 엔지니어로 일하고 있는 아카입니다.
+3개의 회사에서 디자인 시스템을 설계했던 경험이 있고, 지금은 프로덕트 엔지니어로 일하며 개발도 하고 가끔은 디자인도 하고 있습니다
+기업의 디자인 시스템을 설계하며 느꼈던 갈증들을 해결할 수 있는 좋은 기회인 것 같아 합류하게 되었습니다
+많이 배우고 많이 나누며 모두 같이 성장했으면 좋겠습니다! 잘 부탁드립니다!
+
+
+- Role: Engineer
+- GitHub: https://github.com/HowToBeAHappyBoy
+- Discord: Aka
+- LinkedIn: https://www.linkedin.com/in/seozi/
+- Location: 🇰🇷 Seoul
+- Capacity: 10 hr/week
+
 ---
 # 과거 팀원
 
