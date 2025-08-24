@@ -21,17 +21,6 @@
 - Location: 🇬🇧 London
 - Capacity: 4-5hr/week
 
-## Sehwan
-
-안녕하세요. 이제 캐나다에서 풀스텍 개발자로 경력 2년이 되어가는 세환입니다. 달레 스터디 1기를 시작으로 홈페이지 디자인, Dale-UI 초기 멤버로 참여하고 있습니다. 한국에서 UX 리서치를 하면서 자연스럽게 더 나은 사용자 경험을 만들어 가는 것에 관심을 갖게 되었고, 이번 프로젝트 참여를 통해 더 깊은 수준으로 디자인 시스템을 이해하고 기여할 수 있기를 기대하고 있습니다.
-모두 만나서 반갑습니다. 👋
-- Role: Engineer (+ Designer)
-- GitHub: https://github.com/nhistory
-- Discord: sehwan
-- LinkedIn: https://www.linkedin.com/in/sehwann/
-- Location: 🇨🇦 Halifax
-- Capacity: 5hr/week
-
 ## Helena
 
 디자인 시스템 구축은 프론트엔드 엔지니어로서 꼭 경험해보고 싶던 도전이었는데, 직접 기여할 기회를 얻게 되어 정말 설렙니다! 단순히 디자인을 반영하는 개발이 아닌, 디자인 시스템을 더 체계적으로 만들고 개선하는 과정에서 한 단계 더 성장하고 싶어요. 달레 스터디에서 함께해온 시간만큼, 이번에도 좋은 배움과 협업이 될 거라고 믿습니다. 다 같이 멋진 Dale UI 만들어봐요!🎨✨
@@ -181,3 +170,14 @@
 - LinkedIn: https://www.linkedin.com/in/bkidea/
 - Location: 🇰🇷 Sanbon
 - Capacity: 5hr/week 
+
+## Sehwan
+
+안녕하세요. 이제 캐나다에서 풀스텍 개발자로 경력 2년이 되어가는 세환입니다. 달레 스터디 1기를 시작으로 홈페이지 디자인, Dale-UI 초기 멤버로 참여하고 있습니다. 한국에서 UX 리서치를 하면서 자연스럽게 더 나은 사용자 경험을 만들어 가는 것에 관심을 갖게 되었고, 이번 프로젝트 참여를 통해 더 깊은 수준으로 디자인 시스템을 이해하고 기여할 수 있기를 기대하고 있습니다.
+모두 만나서 반갑습니다. 👋
+- Role: Engineer (+ Designer)
+- GitHub: https://github.com/nhistory
+- Discord: sehwan
+- LinkedIn: https://www.linkedin.com/in/sehwann/
+- Location: 🇨🇦 Halifax
+- Capacity: 5hr/week
