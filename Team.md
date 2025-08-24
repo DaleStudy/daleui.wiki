@@ -45,20 +45,6 @@
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
 
-## 선재
-
-안녕하세요👋 한국에서 프론트엔드 개발자로 일하고 있는 이선재입니다.
-회사에서 디자인시스템 관련 2달간 짧은 경험을 해본 경험이 있고😅 평소 디자인시스템을 만들어보고 싶은 욕구가 있었습니다.
-또한 리더보드 프로젝트에서 많은 경험과 배움을 얻어서 이번 디자인시스템을 만드는 과정이 기대가 되어 참여했습니다! 
-프로젝트의 성장에 기여하고 팀원들에게 좋은 동료가 되도록 하겠습니다.😄
-
-- Role: Engineer
-- GitHub: https://github.com/Sunjae95
-- Discord: 선재(Sunjae95)
-- LinkedIn: https://www.linkedin.com/in/%EC%84%A0%EC%9E%AC-%EC%9D%B4-8a3697225/
-- Location: 🇰🇷 Seoul
-- Capacity: 4hr / week
-
 ## hyoseong
 
 디자이너겸 프론트엔드 개발자로 일하고 있는 정효성입니다.
@@ -181,3 +167,17 @@
 - LinkedIn: https://www.linkedin.com/in/sehwann/
 - Location: 🇨🇦 Halifax
 - Capacity: 5hr/week
+
+## 선재
+
+안녕하세요👋 한국에서 프론트엔드 개발자로 일하고 있는 이선재입니다.
+회사에서 디자인시스템 관련 2달간 짧은 경험을 해본 경험이 있고😅 평소 디자인시스템을 만들어보고 싶은 욕구가 있었습니다.
+또한 리더보드 프로젝트에서 많은 경험과 배움을 얻어서 이번 디자인시스템을 만드는 과정이 기대가 되어 참여했습니다! 
+프로젝트의 성장에 기여하고 팀원들에게 좋은 동료가 되도록 하겠습니다.😄
+
+- Role: Engineer
+- GitHub: https://github.com/Sunjae95
+- Discord: 선재(Sunjae95)
+- LinkedIn: https://www.linkedin.com/in/%EC%84%A0%EC%9E%AC-%EC%9D%B4-8a3697225/
+- Location: 🇰🇷 Seoul
+- Capacity: 4hr / week
