@@ -120,6 +120,17 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 10 hr/week
 
+
+## 승현
+서비스 기획자 & 프로덕트 디자이너로 일해왔습니다. 현재는 한국입니다
+(지금은 일을 쉬고 프론트엔드를 은밀하게 공부하고있습니다...)  
+
+- Role: Designer
+- GitHub: https://github.com/sseung30
+- Discord: Seung
+- Location: 🇰🇷 Seoul
+- Capacity: 4-5 hr/week
+
 ---
 # 과거 팀원
 
