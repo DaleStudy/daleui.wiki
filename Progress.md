@@ -54,18 +54,18 @@
 - [ ] Sizing (보류)
 
 ## 컴포넌트
-- [x] Button (임시 구현)
-- [x] Checkbox (임시 구현)
+- [ ] Button (임시 구현)
+- [ ] Checkbox (임시 구현)
 - [x] Heading
 - [x] Icon
-- [ ] Label (개발 중)
+- [x] Label
 - [x] Link
-- [x] RadioGroup (임시 구현)
+- [ ] RadioGroup (임시 구현)
 - [ ] Select
-- [ ] Tag (개발 중)
+- [x] Tag
 - [x] Text (임시 구현)
 - [x] TextInput
-- [ ] PasswordInput (개발 중)
+- [x] PasswordInput
 
 ## 웹사이트
 - [ ] daleui.com (임시 구현)
