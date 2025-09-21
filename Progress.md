@@ -65,7 +65,7 @@
 - [ ] RadioGroup (임시 구현)
 - [ ] Select
 - [x] Tag
-- [x] Text (임시 구현)
+- [x] Text
 - [x] TextInput
 
 
