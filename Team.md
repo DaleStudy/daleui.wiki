@@ -131,6 +131,17 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 4-5 hr/week
 
+
+## 자혜
+안녕하세요, 한국에서 프로덕트 디자이너로 일하고 있습니다.
+다양한 경험을 해봤지만, 시스템을 갖추는 일에 늘 목말랐는데 이렇게 새로운 도전을 할 수 있어 무척 설렙니다!
+엔지니어링에도 관심이 많습니다~ 잘 부탁드립니다.
+- Role: Designer
+- GitHub: https://github.com/jj5u
+- Discord: Jahye
+- Location: 🇰🇷 Seoul
+- Capacity: 5 hr/week
+
 ---
 # 과거 팀원
 
