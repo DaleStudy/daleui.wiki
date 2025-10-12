@@ -11,16 +11,6 @@
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
 
-## MK
-
-현재 영국에서 디자인을 일하고 있습니다. 관심 있는 주제는 Design System, Data driven design 입니다.
-
-- Role: Designer
-- GitHub: https://github.com/boldkang
-- Discord: MK
-- Location: 🇬🇧 London
-- Capacity: 4-5hr/week
-
 ## Helena
 
 디자인 시스템 구축은 프론트엔드 엔지니어로서 꼭 경험해보고 싶던 도전이었는데, 직접 기여할 기회를 얻게 되어 정말 설렙니다! 단순히 디자인을 반영하는 개발이 아닌, 디자인 시스템을 더 체계적으로 만들고 개선하는 과정에서 한 단계 더 성장하고 싶어요. 달레 스터디에서 함께해온 시간만큼, 이번에도 좋은 배움과 협업이 될 거라고 믿습니다. 다 같이 멋진 Dale UI 만들어봐요!🎨✨
@@ -203,3 +193,13 @@
 - LinkedIn: https://www.linkedin.com/in/%EC%84%A0%EC%9E%AC-%EC%9D%B4-8a3697225/
 - Location: 🇰🇷 Seoul
 - Capacity: 4hr / week
+
+## MK
+
+현재 영국에서 디자인을 일하고 있습니다. 관심 있는 주제는 Design System, Data driven design 입니다.
+
+- Role: Designer
+- GitHub: https://github.com/boldkang
+- Discord: MK
+- Location: 🇬🇧 London
+- Capacity: 4-5hr/week
