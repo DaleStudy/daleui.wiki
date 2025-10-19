@@ -8,6 +8,8 @@
 
 ## v1.0
 
+<img width="1886" height="592" alt="2025-10-19 at 09 31 50" src="https://github.com/user-attachments/assets/9e9b650c-d2fe-4090-bec8-a8b3fc1d2557" />
+
 (프로젝트: https://github.com/orgs/DaleStudy/projects/9)
 
 달레 스터디에 특화된 디자인 시스템 (Opiniated Design System)
