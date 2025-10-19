@@ -19,7 +19,6 @@
 
 - Targets
   - v0.1: https://www.daleui.com/ (디자인시스템 홈페이지 - About 페이지 수준)
-  - v0.2: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
 
 ## v2.0
 
@@ -30,6 +29,7 @@
 - 디자인시스템 블로그
 
 - Targets
+  - v0.2: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
   - v1.1: https://www.algodale.com/ (간단한 블로그)
   - v1.2: https://www.daleseo.com/ (복잡한 블로그)
 
