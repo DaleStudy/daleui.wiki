@@ -104,8 +104,7 @@
   - 테스트 → 동작 검증 및 명세 목적
   - 따라서, 스토리에 의존하는 테스트(composeStories 등)는 사용하지 않습니다.
   - 테스트는 스토리 변경에 영향받지 않고 독립적으로 동작해야 합니다.
-  - [관련 논의: Github 이슈](https://github.com/DaleStudy/daleui/issues/468), [관련 논의: 디스코드 정리] (https://discord.com/channels/775115965964222492/1421262330506903562)
-
+  - [관련 논의: Github 이슈](https://github.com/DaleStudy/daleui/issues/468), [관련 논의: 디스코드 정리](https://discord.com/channels/775115965964222492/1421262330506903562)
 ## 의존성
 
 - 항상 의존성을 최신 상태로 유지하기 위해서 Dependabot을 코드 저장소에 설정해놓았습니다.
