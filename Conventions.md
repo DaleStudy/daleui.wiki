@@ -100,8 +100,7 @@
     - https://github.com/DaleStudy/daleui/pull/168#discussion_r2059342361
     - https://discord.com/channels/775115965964222492/1280152682044063837/1366565616299020288
 - 스토리(Storybook) 와 테스트(Unit Test) 는 목적이 다르므로 분리 작성합니다.
-  - 스토리 → 문서화 및 데모 목적
-  - 테스트 → 동작 검증 및 명세 목적
+  - 스토리: 문서화 및 데모 목적 / 테스트: 동작 검증 및 명세 목적
   - 따라서, 스토리에 의존하는 테스트(composeStories 등)는 사용하지 않습니다.
   - 테스트는 스토리 변경에 영향받지 않고 독립적으로 동작해야 합니다.
   - [관련 논의: Github 이슈](https://github.com/DaleStudy/daleui/issues/468), [관련 논의: 디스코드 정리](https://discord.com/channels/775115965964222492/1421262330506903562)
