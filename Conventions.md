@@ -42,6 +42,13 @@
   - 최소 한 명 이상의 관리자가 PR을 검토하고 코멘트를 남깁니다.  
   - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청합니다.  
   - 디자인 변경이 있을 경우, Chromatic을 활용하여 UI Review 단계에서 해당 디자인을 담당한 디자이너에게 리뷰를 요청합니다.
+(생성된 PR의 하단 Merge 부분에서 확인할 수 있음)
+<img width="591" height="446" alt="image" src="https://github.com/user-attachments/assets/f1e2a947-89c9-4f2b-8324-96467f56aa8b" />
+
+> UI Review: 작업 내역을 디자인 담당자에게 확인 요청하는 작업
+<img width="850" height="446" alt="image" src="https://github.com/user-attachments/assets/9da000d4-e21a-460d-9c6f-1fb1f60c4a20" />
+
+> UI Tests: 코드 변경으로 발생한 UI 변경이 혹시 UI Regression은 아닌지 Chromatic이 떠준 스냅샷을 하나씩 비교하면서 개발자가 스스로 확인해주는 작업
   - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합됩니다.  
   - 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
 
