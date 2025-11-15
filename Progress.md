@@ -31,9 +31,9 @@
 - 디자인시스템 블로그
 
 - Targets
-  - v1.1: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
-  - v1.2: https://www.algodale.com/ (간단한 블로그)
-  - v1.3: https://www.daleseo.com/ (복잡한 블로그)
+  - v2.1: https://www.dalestudy.com/ (스터디 웹사이트 - 게시판 수준)
+  - v2.2: https://www.algodale.com/ (간단한 블로그)
+  - v2.3: https://www.daleseo.com/ (복잡한 블로그)
 
 ## v3.0
 
