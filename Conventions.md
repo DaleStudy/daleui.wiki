@@ -90,7 +90,7 @@
   - 관련 논의: https://github.com/DaleStudy/daleui/pull/168#discussion_r2048008436
 - 스토리북은 컴포넌트 함수의 타입에 따라서 알아서 최적의 arg type을 적용해줍니다. 스토리북이 기본으로 설정해준 arg type을 덮어쓰면 컴포넌트의 타입이 변할 때 마다 개발자가 계속 신경써서 arg type을 조정 해줘야하는데 매우 까먹기 쉬운 부분입니다. 따라서 아주 타당한 이유가 있지 않는한 arg type을 직접 지정하는 것은 삼가해주세요.
   - 타당한 이유 예시)
-    1. reactNode Type을 사용해서 story에서 따옴표(")를 사용해야할 떄 -> `controll: 'text'` 사용
+    1. reactNode Type을 사용해서 story에서 따옴표(")를 사용해야할 때 -> `control: 'text'` 사용
     2. 컴포넌트를 여러개 export하는 compound pattern의 경우 -> `argType` 사용
 
 ## 테스트
