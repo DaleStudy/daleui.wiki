@@ -19,10 +19,10 @@
   - https://github.com/DaleStudy/daleui/pull/7
   - https://github.com/DaleStudy/daleui/pull/8
 
-## Radix
-- https://www.radix-ui.com/primitives
+## Ark UI
+- https://ark-ui.com/
 - Headless UI components
-- 웹 접근성 준수 및 개발 생산성을 위함
+- 웹 접근성 준수, Chakra UI 팀 지원, Panda와의 원활한 통합(seamless integration)
 
 ## Storybook
 - https://storybook.js.org/
