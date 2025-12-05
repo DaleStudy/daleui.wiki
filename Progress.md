@@ -56,16 +56,16 @@
 - [ ] Sizing (보류)
 
 ## 컴포넌트
-- [ ] Button (임시 구현)
+- [x] Button
 - [ ] Card
-- [ ] Checkbox (임시 구현)
+- [x] Checkbox
 - [x] Heading
 - [x] Icon
 - [x] Label
 - [x] Link
 - [x] PasswordInput
-- [ ] RadioGroup (임시 구현)
-- [ ] Select
+- [x] RadioGroup
+- [x] Select
 - [x] Tag
 - [x] Text
 - [x] TextInput
