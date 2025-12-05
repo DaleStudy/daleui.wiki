@@ -57,7 +57,7 @@
 
 ## 컴포넌트
 - [x] Button
-- [ ] Card
+- [x] Card
 - [x] Checkbox
 - [x] Heading
 - [x] Icon
@@ -72,7 +72,7 @@
 
 
 ## 웹사이트
-- [ ] daleui.com (임시 구현)
+- [x] daleui.com
 - [ ] www.dalestudy.com
 - [ ] leaderboard.dalestudy.com
 - [ ] algodale.com
