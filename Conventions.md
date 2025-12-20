@@ -84,6 +84,7 @@
 - 이벤트 핸들러를 작성할 때는 화살표 함수를 선언 후에 변수에 할당해주세요.
 - Boolean props는 is, has 접두사를 사용하지 않고 형용사 형태로 작성해주세요. (예: reversed)
 - API의 설명을 작성할 때는 명사형태로 작성해주세요 (예: /** 비활성화 상태 */)
+- 신규 컴포넌트 개발시 `index.ts`에 re-export를 하여 root import`import { button } from "daleui"`가 가능하게 해주세요
 
 ## 스토리
 
