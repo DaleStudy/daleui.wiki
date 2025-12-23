@@ -146,3 +146,31 @@ TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
 ```sh
 $ bunx tsc
 ```
+
+### npm 패키지 배포 과정
+
+```mermaid
+flowchart
+    A[main 브랜치]
+    B[release/x.y.z 브랜치]
+    C["install test<br/>(GitHub Action)"]
+    D["태그 생성<br/>(GitHub Action)"]
+    E["GitHub Release Draft 생성<br/>(GitHub Action)"]
+    F["npm publish 실행<br/>(GitHub Action)"]
+
+    A -->|"release 브랜치 생성<br/>(개발자)"| B
+    B -->|"QA / 테스트 및 수정, PR 생성<br/>(개발자)"| C
+    C -->|"release → main merge<br/>(개발자)"| D
+    D --> E
+    E -->|"내용 검토 및 GitHub Release 발행<br/>(개발자)"| F
+    F --> A
+
+```
+- main 브랜치에서 `release/x.y.z` 브랜치 생성(개발자)
+- QA 및 수정 후 `release → main` PR 생성(개발자)
+- PR 단계에서 install test 실행 (GitHub Actions)
+- PR merge (개발자)
+- PR merge 시 태그 자동 생성 (GitHub Actions)
+- 태그 기준 GitHub Release Draft 자동 생성 (GitHub Actions)
+- Release 검토 및 발행(개발자)
+- Release 발행 시 npm publish 자동 실행 (GitHub Actions)
