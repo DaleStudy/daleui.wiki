@@ -91,7 +91,7 @@
 - Role: Engineer
 - GitHub: https://github.com/Hecklebot
 - Discord: 소한샘
-- LinkedIn: https://www.linkedin.com/in/%ED%95%9C%EC%83%98-%EC%86%8C-a48012214/
+- LinkedIn: https://www.linkedin.com/in/hansaem-so/
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
