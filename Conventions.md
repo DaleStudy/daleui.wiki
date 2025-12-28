@@ -160,7 +160,7 @@ flowchart
 
     A -->|"release 브랜치 생성<br/>(개발자)"| B
     B -->|"QA / 테스트 및 수정, PR 생성<br/>(개발자)"| C
-    C -->|"release → main merge<br/>(개발자)"| D
+    C -->|"release/x.y.z → main 병합<br/>(개발자)"| D
     D --> E
     E -->|"내용 검토 및 GitHub Release 발행<br/>(개발자)"| F
     F --> A
