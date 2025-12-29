@@ -24,3 +24,20 @@ bun run sb # or bun run storybook
 # 마케팅 웹사이트 실행 (마케팅 웹사이트 기여 시)
 bun run dev
 ```
+
+## 기술 스택
+
+- [Figma](https://www.figma.com/): 디자인, 회고
+- [React](https://react.dev/): UI renderer
+- [Panda](https://panda-css.com/): Styling engine
+- [Ark UI](https://ark-ui.com/): Headless UI components
+- [Storybook](https://storybook.js.org/): 컴포넌트 시연, 문서화
+- [Chromatic](https://storybook.js.org/): UI Preview/Tests/Reviews
+- [Vite](https://vite.dev/): Bundler
+- [Vitest](http://vitest.dev/): Test Runner, Test Matcher
+- [TestingLibrary)(https://testing-library.com/): UI Testing
+- [HappyDom](https://github.com/capricorn86/happy-dom): Testing DOM
+- [ESLint](https://eslint.org/): Linter
+- [Prettier](https://prettier.io/): Formatter
+- [GitHub Actions](https://github.com/features/actions): CI/CD
+- [Bun](https://bun.sh/): JS Runtime
