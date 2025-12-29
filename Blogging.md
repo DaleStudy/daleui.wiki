@@ -21,3 +21,9 @@ Discussions에 작성한 글은 고유한 링크가 생기기 때문에 달레 �
 - 다른 팀원들은 초안을 검토하고 피드백을 제공하고 작성자는 피드백을 반영합니다. 이 공동 작업을 통해서 글의 완성도를 높여 나갑니다. 특히 부적절하게 민감한 내용이 들어가지 않도록 주의합시다.
 - 발행이 준비된 글의 제목에서는 "블로그"를 카테고리로 옮기고 게시물의 링크를 팀원들에게 전달하여 여러 채널을 통해 공유될 수 있도록 합니다.
 - 글을 발행할 때는 저작권 보호를 위해서 크리에이티브 커먼즈 4.0 라이선스를 사용합니다. (참조: https://www.daleseo.com/creativecommons/)
+
+```md
+---
+
+This work is licensed under [CC BY 4.0](http://creativecommons.org/licenses/by/4.0/?ref=chooser-v1)  ![cc xlarge](https://github.com/user-attachments/assets/52c997be-c31d-401f-b982-5d6202e0fe56)![by xlarge](https://github.com/user-attachments/assets/919810d3-d421-4864-8286-9324a5b36bc7)
+```
