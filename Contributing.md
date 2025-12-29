@@ -35,7 +35,7 @@ bun run dev
 - [Chromatic](https://storybook.js.org/): UI Preview/Tests/Reviews
 - [Vite](https://vite.dev/): Bundler
 - [Vitest](http://vitest.dev/): Test Runner, Test Matcher
-- [TestingLibrary)(https://testing-library.com/): UI Testing
+- [TestingLibrary](https://testing-library.com/): UI Testing
 - [HappyDom](https://github.com/capricorn86/happy-dom): Testing DOM
 - [ESLint](https://eslint.org/): Linter
 - [Prettier](https://prettier.io/): Formatter
