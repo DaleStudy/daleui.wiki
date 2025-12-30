@@ -154,15 +154,13 @@ flowchart
     A[main 브랜치]
     B[release/x.y.z 브랜치]
     C["install test<br/>(GitHub Action)"]
-    D["태그 생성<br/>(GitHub Action)"]
-    E["GitHub Release Draft 생성<br/>(GitHub Action)"]
+    D["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
     F["npm publish 실행<br/>(GitHub Action)"]
 
     A -->|"release 브랜치 생성<br/>(개발자)"| B
     B -->|"QA / 테스트 및 수정, PR 생성<br/>(개발자)"| C
-    C -->|"release/x.y.z → main 병합<br/>(개발자)"| D
-    D --> E
-    E -->|"내용 검토 및 GitHub Release 발행<br/>(개발자)"| F
+    C -->|"release → main merge<br/>(개발자)"| D
+    D -->|"내용 검토 및 GitHub Release 발행<br/>(개발자)"| F
     F --> A
 
 ```
