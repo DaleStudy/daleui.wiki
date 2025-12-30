@@ -162,5 +162,4 @@ flowchart
     C -->|"release → main merge<br/>(개발자)"| D
     D -->|"내용 검토 및 GitHub Release 발행<br/>(개발자)"| F
     F --> A
-
 ```
