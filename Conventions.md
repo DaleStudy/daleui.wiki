@@ -151,22 +151,10 @@ $ bunx tsc
 
 ```mermaid
 flowchart
-  subgraph CD["Continuous Delivery"]
-    direction TB
-    MAIN[main 브랜치]
-    RELEASE["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
-    PUBLISH["npm publish 실행<br/>(GitHub Action)"]
+  MAIN[main 브랜치]
+  RELEASE["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
+  PUBLISH["npm publish 실행<br/>(GitHub Action)"]
 
-    MAIN -->|"GitHub UI에서 수동 실행<br/>(개발자)"| RELEASE
-    RELEASE -->|"Release Draft 확인 후 발행<br/>(개발자)"| PUBLISH
-  end
-  subgraph CI["Continuous Integration"]
-    direction TB
-    PR[Pull Request]
-    INT["Integration<br/>(GitHub Action)"]
-    NPMTEST["NPM Install Test<br/>(GitHub Action)"]
-
-    PR --> INT
-    PR --> NPMTEST
-  end
+  MAIN -->|"GitHub UI에서 수동 실행<br/>(개발자)"| RELEASE
+  RELEASE -->|"Release Draft 확인 후 발행<br/>(개발자)"| PUBLISH
 ```
