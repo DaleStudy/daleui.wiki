@@ -60,30 +60,6 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 8hr/week
 
-## 살미
-반갑습니다! 한국, 서울에서 프론트엔드 및 백엔드 개발자로 5년 정도 일한 살미입니다. 현재는 퇴사하고 좀 휴식기를 가지고 있습니다.
-오픈소스 프로젝트에 드디어 참여할 수 있게 되어 영광이네요. 좋은 경험이 되면 좋겠습니다!
-
-- Role: Engineer
-- GitHub: https://github.com/Lustellz
-- Discord: Lustellz(살미)
-- LinkedIn: https://www.linkedin.com/in/tasha0417/
-- Location: 🇰🇷 Seoul
-- Capacity: 5 - 10hr/week
-
-## 은지
-
-안녕하세요! 한국에서 프론트엔드 개발자로 일하고 있는 유은지입니다.
-여러 팀원들과 디자인시스템을 개발할 수 있는 좋은 경험을 하고 싶어 참여하게 되었습니다.
-잘부탁드립니다!😊
-
-- Role: Engineer
-- GitHub: https://github.com/y00eunji
-- Discord: y00eunji
-- LinkedIn: https://www.linkedin.com/in/y00eunji/
-- Location: 🇰🇷 Seoul
-- Capacity: 5hr/week
-
 ## 한샘
 
 안녕하세요. 한국에서 프론트엔드 개발자로 일하고 있는 소한샘입니다. 디자인 시스템과 좋은 협업 문화에 관심이 많은데 좋은 기회가 생겨 기쁩니다. 많이 배우고 지식을 공유하는 관계가 되면 좋겠습니다. 잘 부탁드립니다~
@@ -94,22 +70,6 @@
 - LinkedIn: https://www.linkedin.com/in/hansaem-so/
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
-
-## Aka (아카)
-
-안녕하세요! 한국에서 프론트엔드 엔지니어로 일하고 있는 아카입니다.
-3개의 회사에서 디자인 시스템을 설계했던 경험이 있고, 지금은 프로덕트 엔지니어로 일하며 개발도 하고 가끔은 디자인도 하고 있습니다
-기업의 디자인 시스템을 설계하며 느꼈던 갈증들을 해결할 수 있는 좋은 기회인 것 같아 합류하게 되었습니다
-많이 배우고 많이 나누며 모두 같이 성장했으면 좋겠습니다! 잘 부탁드립니다!
-
-
-- Role: Engineer
-- GitHub: https://github.com/HowToBeAHappyBoy
-- Discord: Aka
-- LinkedIn: https://www.linkedin.com/in/seozi/
-- Location: 🇰🇷 Seoul
-- Capacity: 10 hr/week
-
 
 ## 승현
 서비스 기획자 & 프로덕트 디자이너로 일해왔습니다. 현재는 한국입니다
@@ -203,3 +163,42 @@
 - Discord: MK
 - Location: 🇬🇧 London
 - Capacity: 4-5hr/week
+
+## 살미
+반갑습니다! 한국, 서울에서 프론트엔드 및 백엔드 개발자로 5년 정도 일한 살미입니다. 현재는 퇴사하고 좀 휴식기를 가지고 있습니다.
+오픈소스 프로젝트에 드디어 참여할 수 있게 되어 영광이네요. 좋은 경험이 되면 좋겠습니다!
+
+- Role: Engineer
+- GitHub: https://github.com/Lustellz
+- Discord: Lustellz(살미)
+- LinkedIn: https://www.linkedin.com/in/tasha0417/
+- Location: 🇰🇷 Seoul
+- Capacity: 5 - 10hr/week
+
+## 은지
+
+안녕하세요! 한국에서 프론트엔드 개발자로 일하고 있는 유은지입니다.
+여러 팀원들과 디자인시스템을 개발할 수 있는 좋은 경험을 하고 싶어 참여하게 되었습니다.
+잘부탁드립니다!😊
+
+- Role: Engineer
+- GitHub: https://github.com/y00eunji
+- Discord: y00eunji
+- LinkedIn: https://www.linkedin.com/in/y00eunji/
+- Location: 🇰🇷 Seoul
+- Capacity: 5hr/week
+
+## Aka (아카)
+
+안녕하세요! 한국에서 프론트엔드 엔지니어로 일하고 있는 아카입니다.
+3개의 회사에서 디자인 시스템을 설계했던 경험이 있고, 지금은 프로덕트 엔지니어로 일하며 개발도 하고 가끔은 디자인도 하고 있습니다
+기업의 디자인 시스템을 설계하며 느꼈던 갈증들을 해결할 수 있는 좋은 기회인 것 같아 합류하게 되었습니다
+많이 배우고 많이 나누며 모두 같이 성장했으면 좋겠습니다! 잘 부탁드립니다!
+
+
+- Role: Engineer
+- GitHub: https://github.com/HowToBeAHappyBoy
+- Discord: Aka
+- LinkedIn: https://www.linkedin.com/in/seozi/
+- Location: 🇰🇷 Seoul
+- Capacity: 10 hr/week
