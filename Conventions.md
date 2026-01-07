@@ -150,11 +150,13 @@ $ bunx tsc
 ## npm 패키지 배포 과정
 
 ```mermaid
-flowchart
+flowchart TD
   MAIN[main 브랜치]
-  RELEASE["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
+  RELEASE_PR["버전 bump &<br/>Release PR 생성<br/>(GitHub Action)"]
+  TAG["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
   PUBLISH["npm publish 실행<br/>(GitHub Action)"]
 
-  MAIN -->|"GitHub UI에서 수동 실행<br/>(개발자)"| RELEASE
-  RELEASE -->|"Release Draft 확인 후 발행<br/>(개발자)"| PUBLISH
+  MAIN -->|"GitHub UI에서 수동 실행<br/>(개발자)"| RELEASE_PR
+  RELEASE_PR -->|"Release PR 리뷰 & 머지<br/>(개발자)"| TAG
+  TAG -->|"Release 발행<br/>(개발자)"| PUBLISH
 ```
