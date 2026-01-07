@@ -156,7 +156,7 @@ flowchart TD
   TAG["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
   PUBLISH["npm publish 실행<br/>(GitHub Action)"]
 
-  MAIN -->|"GitHub UI에서 수동 실행<br/>(개발자)"| RELEASE_PR
+  MAIN -->|"GitHub UI에서<br/>Release PR 실행<br/>(개발자)"| RELEASE_PR
   RELEASE_PR -->|"Release PR 리뷰 & 머지<br/>(개발자)"| TAG
-  TAG -->|"Release 발행<br/>(개발자)"| PUBLISH
+  TAG -->|"GitHub Release 발행<br/>(개발자)"| PUBLISH
 ```
