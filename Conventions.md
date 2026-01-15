@@ -96,6 +96,8 @@
   - 타당한 이유 예시)
     1. reactNode Type을 사용해서 story에서 따옴표(")를 사용해야할 때 -> `control: 'text'` 사용
     2. 컴포넌트를 여러개 export하는 compound pattern의 경우 -> `argType` 사용
+- 항상 고정되어야 하는 prop은 Story의 argTypes에서 control: false로 선언합니다.
+  - ex) Orientation Story에서 orientation props
 
 ## 테스트
 
