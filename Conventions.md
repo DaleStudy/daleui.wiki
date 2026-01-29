@@ -43,7 +43,7 @@
 7. **PR 리뷰 및 병합**  
   - 최소 한 명 이상의 관리자가 PR을 검토하고 코멘트를 남깁니다.  
   - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청합니다.  
-  - 디자인 변경이 있을 경우, PR에 ui 태그를 달아서 Chromatic을 실행하빈다. 
+  - 디자인 변경이 있을 경우, PR에 ui 태그를 달아서 Chromatic을 실행합니다. 
   - UI Review 체크에서 해당 디자인을 담당한 디자이너에게 리뷰를 요청합니다.
 (생성된 PR의 하단 Merge 부분에서 확인할 수 있음)
 <img width="850" height="650" alt="image" src="https://github.com/user-attachments/assets/418d8c76-f515-4b46-8723-57a654fdfa34" />
