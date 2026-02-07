@@ -100,6 +100,7 @@
 - Role: PM
 - GitHub: https://github.com/JJinuk
 - Discord: Joel
+- LinkedIn: https://www.linkedin.com/in/jinuk/
 - Location: 🇰🇷 Seongnam
 - Capacity: 5 hr/week
 
