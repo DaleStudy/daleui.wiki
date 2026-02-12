@@ -71,6 +71,17 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
+## 윤섭
+
+안녕하세요. 한국에서 프론트엔드 파트를 깊게 이해하고자 뉴스레터와 링크드인을 꾸준히 하고 있는 심윤섭입니다. 한국에서의 프론트엔드, 특히 디자인 시스템의 좋은 레퍼런스가 많이 없다는 공감대에 맞춰 참가하게 되었습니다. 좋은 레퍼런스가 되기 위해 같이 나아갔으면 좋겠습니다!
+
+- Role: Engineer
+- GitHub: https://github.com/SimYunSup
+- Discord: Yunsup Sim
+- LinkedIn: https://www.linkedin.com/in/pedogunu/
+- Location: 🇰🇷 Seoul
+- Capacity: 10 hr/week
+
 ## 승현
 서비스 기획자 & 프로덕트 디자이너로 일해왔습니다. 현재는 한국입니다
 (지금은 일을 쉬고 프론트엔드를 은밀하게 공부하고있습니다...)  
