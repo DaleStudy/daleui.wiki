@@ -152,16 +152,3 @@ TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
 $ bunx tsc
 ```
 
-## npm 패키지 배포 과정
-
-```mermaid
-flowchart TD
-  MAIN[main 브랜치]
-  RELEASE_PR["버전 bump &<br/>Release PR 생성<br/>(GitHub Action)"]
-  TAG["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
-  PUBLISH["npm publish 실행<br/>(GitHub Action)"]
-
-  MAIN -->|"GitHub UI에서<br/>Release PR 실행<br/>(개발자)"| RELEASE_PR
-  RELEASE_PR -->|"Release PR 리뷰 & 머지<br/>(개발자)"| TAG
-  TAG -->|"GitHub Release 발행<br/>(개발자)"| PUBLISH
-```
