@@ -73,12 +73,6 @@
 
 - 관련 논의: https://github.com/DaleStudy/leaderboard/pull/18#pullrequestreview-2377895806
 
-## 코드 작성 및 검토
-
-- 컴포넌트 설계와 구현은 구분해서 Pull Request를 제출합니다. 바람직한 컴포넌트 API에 대한 사전 합의를 진행함으로써 엉뚱한 구현을 방지하기 위함입니다.
-- PR 병합을 하기 위해서는 최소 1명의 동료 개발자로부터 승인을 받아야 하지만, 품질 향상을 위해서 긴급 건이 아니라면 2개의 승인을 받는 것이 권장됩니다.
-- [Proposed] "Resolve conversation" 버튼은 코드 검토자가 피드백이 본인이 의도한 대로 조치되었는지 확인하는 차원에서 누릅니다. 코드 작성자가 임의로 Resolved 표시할 시 불필요한 오해가 생길 수 있습니다.
-
 ## 컴포넌트
 
 - 함수 컴포넌트 작성할 때는 `function` 키워드로 선언해주세요.
@@ -117,38 +111,3 @@
   - 따라서, 스토리에 의존하는 테스트(composeStories 등)는 사용하지 않습니다.
   - 테스트는 스토리 변경에 영향받지 않고 독립적으로 동작해야 합니다.
   - [관련 논의: Github 이슈](https://github.com/DaleStudy/daleui/issues/468), [관련 논의: 디스코드 정리](https://discord.com/channels/775115965964222492/1421262330506903562)
-## 의존성
-
-- 항상 의존성을 최신 상태로 유지하기 위해서 Dependabot을 코드 저장소에 설정해놓았습니다.
-- Dependabot이 올린 PR을 늦지 않게 검토 및 병합하고 새로운 버전이 일으키는 breaking changes를 대응하는 작업은 팀 개발자 모두의 공동 책임입니다.
-- Dependabot이 올린 PR을 반드시 PR 코멘트를 통해서 Dependabot에게 원하시는 작업을 시켜주세요. 직접 수정하시면 Dependabot은 해당 PR을 더 이상 자동으로 관리해주지 않습니다.
-
-## 품질 검사
-
-main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않도록 PR을 올리시면 자동으로 품질 검사가 진행되고 실패할 경우 병합이 불가능합니다.
-각 품질 검사는 개발자가 로컬 환경에서 직접 진행하실 수도 있습니다.
-
-### Formatting
-Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
-VSCode 사용자 분들은 [Prettier 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
-
-[Prettier options](https://prettier.io/docs/options) 는 기본 설정값으로 해주시길 바랍니다.
-
-### Linting
-
-ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르고 있습니다.
-린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bun run lint
-```
-
-### Type Checking
-
-TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
-타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
-
-```sh
-$ bunx tsc
-```
-
