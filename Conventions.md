@@ -20,7 +20,7 @@
 
 1. [프로젝트 보드](https://github.com/orgs/DaleStudy/projects/9)에서 `To Do` 상태의 티켓을 선택하고 본인에게 할당합니다.
 2. **프로젝트 설정**  
-  - 먼저 [프로젝트 설정 가이드](#프로젝트-설정)를 완료합니다.
+  - 먼저 [프로젝트 설정 가이드](https://github.com/DaleStudy/daleui/wiki/Contributing#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)를 완료합니다.
 3. **브랜치 생성**  
   - `main` 브랜치에서 새로운 **feature 브랜치**를 생성합니다.  
   - 브랜치 이름에는 `-`, `_` 외의 **특수문자 사용은 제한**됩니다.  
