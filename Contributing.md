@@ -97,3 +97,7 @@ flowchart TD
   RELEASE_PR -->|"Release PR 리뷰 & 머지<br/>(개발자)"| TAG
   TAG -->|"GitHub Release 발행<br/>(개발자)"| PUBLISH
 ```
+
+## 기여 전 확인사항
+
+코드 스타일, 네이밍 규칙, PR 작성 규칙 등을 이해하기 위해 먼저 [컨벤션 문서](https://github.com/DaleStudy/daleui/wiki/Conventions)를 읽어주세요.
