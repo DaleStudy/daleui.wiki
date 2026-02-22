@@ -42,6 +42,12 @@ bun run dev
 - [GitHub Actions](https://github.com/features/actions): CI/CD
 - [Bun](https://bun.sh/): JS Runtime
 
+## 의존성
+
+- 항상 의존성을 최신 상태로 유지하기 위해서 Dependabot을 코드 저장소에 설정해놓았습니다.
+- Dependabot이 올린 PR을 늦지 않게 검토 및 병합하고 새로운 버전이 일으키는 breaking changes를 대응하는 작업은 팀 개발자 모두의 공동 책임입니다.
+- Dependabot이 올린 PR을 반드시 PR 코멘트를 통해서 Dependabot에게 원하시는 작업을 시켜주세요. 직접 수정하시면 Dependabot은 해당 PR을 더 이상 자동으로 관리해주지 않습니다.
+
 
 ## 품질 검사
 
