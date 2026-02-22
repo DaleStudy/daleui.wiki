@@ -43,6 +43,35 @@ bun run dev
 - [Bun](https://bun.sh/): JS Runtime
 
 
+## 품질 검사
+
+main 브랜치에 품질 기준에 미달하는 코드가 유입이 되지 않도록 PR을 올리시면 자동으로 품질 검사가 진행되고 실패할 경우 병합이 불가능합니다.
+각 품질 검사는 개발자가 로컬 환경에서 직접 진행하실 수도 있습니다.
+
+### Formatting
+Prettier를 통해서 일관적인 코드 포멧팅을 유지하고 있습니다.
+VSCode 사용자 분들은 [Prettier 익스텐션](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)을 쓰시면 코드를 작성하면서 자동으로 코드를 포멧팅할 수 있어서 편하니 추천드립니다.
+
+[Prettier options](https://prettier.io/docs/options) 는 기본 설정값으로 해주시길 바랍니다.
+
+### Linting
+
+ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르고 있습니다.
+린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
+
+```sh
+$ bun run lint
+```
+
+### Type Checking
+
+TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
+타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
+
+```sh
+$ bunx tsc
+```
+
 ## npm 패키지 배포 과정
 
 ```mermaid
