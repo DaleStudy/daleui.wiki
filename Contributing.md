@@ -76,7 +76,7 @@ $ bun run lint
 
 ### Type Checking
 
-TypeScirpt를 통해서 정적 타입 검사를 하고 있습니다.
+TypeScript를 통해서 정적 타입 검사를 하고 있습니다.
 타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
 
 ```sh
