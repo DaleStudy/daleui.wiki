@@ -9,7 +9,7 @@
 
 - 우리는 무엇을 위해 모였는가?: [Charter](https://github.com/DaleStudy/daleui/wiki/Charter)
 - 우리는 어떻게 함께 일하는가?: [Norms](https://github.com/DaleStudy/daleui/wiki/Norms)
-- 팀원 명단: [Team](https://github.com/DaleStudy/daleui/wiki/Team)
+- 팀원 명단: [Members](https://github.com/DaleStudy/daleui/wiki/Members)
 - 목표: [Goals](https://github.com/DaleStudy/daleui/wiki/Goals)
 - 컨벤션: [Conventions](https://github.com/DaleStudy/daleui/wiki/Conventions)
 - 진척 상황: [Progress](https://github.com/DaleStudy/daleui/wiki/Progress)
