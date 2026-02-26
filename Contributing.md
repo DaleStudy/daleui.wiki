@@ -71,9 +71,11 @@ ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르�
 린팅 규칙을 위반하고 있는 코드가 있는지 확인하려면 다음 명령어를 실행합니다.
 
 ```sh
-$ bun run lint
+# 전체 검사
+bun run lint
 
-$ bun run lint src/components/TextInput/TextInput.tsx
+# 특정 파일 검사
+bun run lint src/components/TextInput/TextInput.tsx
 ```
 
 ### Type Checking
@@ -82,7 +84,7 @@ TypeScript를 통해서 정적 타입 검사를 하고 있습니다.
 타입 오류가 있는지 확인하려면 다음 명령어를 실행합니다.
 
 ```sh
-$ bunx tsc
+bunx tsc
 ```
 
 ## npm 패키지 배포 과정
