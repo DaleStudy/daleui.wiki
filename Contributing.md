@@ -72,6 +72,8 @@ ESLint를 통해서 잠재적인 문제를 발견하고 모범 사례를 따르�
 
 ```sh
 $ bun run lint
+
+$ bun run lint src/components/TextInput/TextInput.tsx
 ```
 
 ### Type Checking
