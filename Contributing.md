@@ -42,6 +42,55 @@ bun run dev
 - [GitHub Actions](https://github.com/features/actions): CI/CD
 - [Bun](https://bun.sh/): JS Runtime
 
+
+## PR 관리
+
+1. [프로젝트 보드](https://github.com/orgs/DaleStudy/projects/9)에서 `To Do` 상태의 티켓을 선택하고 본인에게 할당해 주세요.
+2. **프로젝트 설정**
+
+- 먼저 [프로젝트 설정 가이드](https://github.com/DaleStudy/daleui/wiki/Contributing#%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EC%A0%95)를 완료해 주세요.
+
+3. **브랜치 생성**
+
+- `main` 브랜치에서 새로운 **feature 브랜치**를 생성해 주세요.
+- 브랜치 이름에는 `-`, `_` 외의 **특수문자를 사용하지 마세요**.  
+  [참고 이슈](https://github.com/DaleStudy/daleui/issues/78#issuecomment-2753078560)
+
+4. **기능 구현 및 커밋**
+
+- 브랜치 내에서 소스 코드를 수정하고 커밋해 주세요.
+- 변경이 모두 완료되면 포크받은 리포지토리 브랜치를 푸시해 주세요.
+
+5. **테스트 작성**
+
+- 기여한 코드가 정상적으로 동작하는지 확인하는 테스트 코드를 작성해 주세요.
+
+6. **PR 생성**
+
+- [Pull Requests 페이지](https://github.com/DaleStudy/daleui/pulls)에서 새로운 PR을 생성해 주세요.
+- PR 제목과 설명은 가급적 한국어로 작성해주세요. 이슈 제목과 일치하도록 작성해 주세요.
+- PR이 등록된 이슈와 연관된다면, PR 생성 후 오른쪽 사이드바 `Development` 항목에서 해당 이슈를 선택해 연결해주세요.
+
+  <img src="https://github.com/user-attachments/assets/9c5a398f-531c-4a66-8720-e43f0c5b968f" alt="PR 이슈 연결 예시" width="400">
+
+7. **PR 리뷰 및 병합**
+
+- 최소 한 명 이상의 관리자에게 PR 검토와 코멘트를 받아 주세요.
+- 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청해 주세요.
+- 디자인 변경이 있을 경우, PR에 ui 태그를 달아서 Chromatic을 실행해 주세요.
+- UI Review 체크에서 해당 디자인을 담당한 디자이너에게 리뷰를 요청해 주세요.
+  (생성된 PR의 하단 Merge 부분에서 확인할 수 있음)
+  <img width="850" height="650" alt="image" src="https://github.com/user-attachments/assets/418d8c76-f515-4b46-8723-57a654fdfa34" />
+
+> UI Review: 작업 내역을 디자인 담당자에게 확인 요청하는 작업
+
+<img width="850" height="446" alt="image" src="https://github.com/user-attachments/assets/9da000d4-e21a-460d-9c6f-1fb1f60c4a20" />
+
+> UI Tests: 코드 변경이 의도치 않은 UI 변화를 일으키지 않았는지, Chromatic 스냅샷을 하나씩 비교하며 개발자가 직접 확인하는 작업
+
+- **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합해 주세요.
+- 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
+
 ## 코드 작성 및 검토
 
 - PR 병합을 하기 위해서는 최소 1명의 동료 개발자로부터 승인을 받아야 하지만, 품질 향상을 위해서 긴급 건이 아니라면 2개의 승인을 받는 것이 권장됩니다.
