@@ -40,7 +40,7 @@
     2. 컴포넌트를 여러개 export하는 compound pattern의 경우 -> `argType` 사용
 - 항상 고정되어야 하는 prop은 Story의 argTypes에서 control: false로 선언해 주세요.
   - ex) Orientation Story에서 orientation props
-- Docs 설명의 경우 컴포넌트의 주석으로 작성하는것을 원칙으로 하되 compound pattern의 경우 컴포넌트를 리턴하는것이 아니기에 스토리에 작성합니다.
+- Docs 설명은 기본적으로 컴포넌트 주석에 작성합니다. 다만, Compound Pattern의 경우 개별 컴포넌트가 직접 export되지 않으므로 Docs 설명은 스토리에 작성합니다.
   - 관련 논의: https://github.com/DaleStudy/daleui/pull/489#discussion_r2418251290
 
 ## 테스트
