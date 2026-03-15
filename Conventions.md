@@ -7,17 +7,27 @@
 - 변수 이름, 함수 이름, prop 이름은 모두 camelCase로 letter case를 통일해 주세요.
 - `index.tsx` 파일을 통해 re-export하지 마세요.
 
-```
-├── src
-│   ├── components
-│   │   ├── Checkbox
-│   │   │   ├── Checkbox.stories.tsx
-│   │   │   ├── Checkbox.test.tsx
-│   │   │   └── Checkbox.tsx
-```
+  ```
+  ├── src
+  │   ├── components
+  │   │   ├── Checkbox
+  │   │   │   ├── Checkbox.stories.tsx
+  │   │   │   ├── Checkbox.test.tsx
+  │   │   │   └── Checkbox.tsx
+  ```
 
-- 관련 논의: https://github.com/DaleStudy/leaderboard/pull/18#pullrequestreview-2377895806
-
+  - 관련 논의: https://github.com/DaleStudy/leaderboard/pull/18#pullrequestreview-2377895806
+- Compound pattern의 경우 `Object.assign`을 통한 다음 dot-notation 형식의 export만 제공해 주세요.
+  - 최상단 Root는 무조건 dot-notation없이 제공
+  - named-export는 따로 제공하지 않음
+  ```jsx
+  <Card> {/* 최상단 Root는 무조건 dot-notation없이 제공 */}
+    <Card.Header />
+    <Card.Body />
+    <Card.Footer />
+  </Card>
+  ```
+  - 관련 논의: https://github.com/DaleStudy/daleui/issues/830
 ## 컴포넌트
 
 - 함수 컴포넌트를 작성할 때는 `function` 키워드로 선언해주세요.
