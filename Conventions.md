@@ -17,9 +17,9 @@
   ```
 
   - 관련 논의: https://github.com/DaleStudy/leaderboard/pull/18#pullrequestreview-2377895806
-- Compound pattern의 경우 `Object.assign`을 통한 다음 dot-notation 형식의 export만 제공해 주세요.
+- Compound pattern의 경우 `Object.assign`을 통한 다음 dot-notation 형식의 export과 RSC 지원을 위한 named-export를 제공해 주세요.
   - 최상단 Root는 무조건 dot-notation없이 제공
-  - named-export는 따로 제공하지 않음
+  - named-export를 따로 제공
   ```jsx
   <Card> {/* 최상단 Root는 무조건 dot-notation없이 제공 */}
     <Card.Header />
