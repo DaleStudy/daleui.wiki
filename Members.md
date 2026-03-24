@@ -60,17 +60,6 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 8hr/week
 
-## 한샘
-
-안녕하세요. 한국에서 프론트엔드 개발자로 일하고 있는 소한샘입니다. 디자인 시스템과 좋은 협업 문화에 관심이 많은데 좋은 기회가 생겨 기쁩니다. 많이 배우고 지식을 공유하는 관계가 되면 좋겠습니다. 잘 부탁드립니다~
-
-- Role: Engineer
-- GitHub: https://github.com/Hecklebot
-- Discord: 소한샘
-- LinkedIn: https://www.linkedin.com/in/hansaem-so/
-- Location: 🇰🇷 Seoul
-- Capacity: 5 hr/week
-
 ## 윤섭
 
 안녕하세요. 한국에서 프론트엔드 파트를 깊게 이해하고자 뉴스레터와 링크드인을 꾸준히 하고 있는 심윤섭입니다. 한국에서의 프론트엔드, 특히 디자인 시스템의 좋은 레퍼런스가 많이 없다는 공감대에 맞춰 참가하게 되었습니다. 좋은 레퍼런스가 되기 위해 같이 나아갔으면 좋겠습니다!
@@ -225,3 +214,14 @@
 - LinkedIn: https://www.linkedin.com/in/seozi/
 - Location: 🇰🇷 Seoul
 - Capacity: 10 hr/week
+
+## 한샘
+
+안녕하세요. 한국에서 프론트엔드 개발자로 일하고 있는 소한샘입니다. 디자인 시스템과 좋은 협업 문화에 관심이 많은데 좋은 기회가 생겨 기쁩니다. 많이 배우고 지식을 공유하는 관계가 되면 좋겠습니다. 잘 부탁드립니다~
+
+- Role: Engineer
+- GitHub: https://github.com/Hecklebot
+- Discord: 소한샘
+- LinkedIn: https://www.linkedin.com/in/hansaem-so/
+- Location: 🇰🇷 Seoul
+- Capacity: 5 hr/week
