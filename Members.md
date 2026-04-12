@@ -92,18 +92,6 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
-
-## 조엘
-안녕하세요👋, 기술을 재밌게 이야기하고 싶은 조엘입니다.
-기술과 관련된 커뮤니티를 운영하면서 크고 작은 행사를 운영하다 보니, 오픈 소스 프로젝트에도 기여를 해보고 싶어
-이렇게 참여하게 되었습니다. 모두들 잘 부탁드려요!!
-- Role: PM
-- GitHub: https://github.com/JJinuk
-- Discord: Joel
-- LinkedIn: https://www.linkedin.com/in/jinuk/
-- Location: 🇰🇷 Seongnam
-- Capacity: 5 hr/week
-
 ---
 # 과거 팀원
 
