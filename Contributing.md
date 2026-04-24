@@ -156,15 +156,37 @@ bunx tsc
 
 ```mermaid
 flowchart TD
-  MAIN[main 브랜치]
-  RELEASE_PR["버전 bump &<br/>Release PR 생성<br/>(GitHub Action)"]
-  TAG["태그 생성 &<br/>GitHub Release Draft 생성<br/>(GitHub Action)"]
-  PUBLISH["npm publish 실행<br/>(GitHub Action)"]
+  RELEASE_PR["1. GitHub UI > Actions에서<br/>Release PR 생성<br/>(개발자)"]
+  TAG["3. 자동으로 태그 & GitHub Release Draft 생성됨<br/>(GitHub Action)"]
+  PUBLISH["4. npm publish 실행<br/>(GitHub Action)"]
 
-  MAIN -->|"GitHub UI에서<br/>Release PR 실행<br/>(개발자)"| RELEASE_PR
-  RELEASE_PR -->|"Release PR 리뷰 & 머지<br/>(개발자)"| TAG
-  TAG -->|"GitHub Release 발행<br/>(개발자)"| PUBLISH
+  RELEASE_PR --> |"2. Release PR Approve & Merge<br/>(개발자)"| TAG
+  TAG --> PUBLISH
 ```
+1. GitHub UI에서 Actions탭 > Workflow 목록 중, 'Release PR ⬆️' 클릭 > Run workflow 클릭 > Branch: main, Version bump type은 patch/minor/major 중 선택
+<img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/470331db-9b8d-4695-96fb-58481fd0e78e" />
+<br/>
+<img width="384" height="346" alt="image" src="https://github.com/user-attachments/assets/1a0f27d2-f0ff-41a9-913e-3208c929992a" />
+
+<br/>
+<br/>
+2. 생성된 Release PR Approve & Merge
+<br/>
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/8ac3a351-ca1d-48b3-9041-6c9a9a811e8d" />
+
+<br/>
+<br/>
+
+3. Release PR이 Merge되면 자동으로 태그 & GitHub Release Draft 생성됨
+<br/>
+
+4. 생성된 Release Draft > Edit모드 > Publish release
+<img width="354" height="159" alt="image" src="https://github.com/user-attachments/assets/6814aba1-21c1-4192-83f9-eb35c9a4872a" />
+<br/>
+<br/>
+
+5. [npm사이트](https://www.npmjs.com/package/daleui)에서 버전 update 확인
+<img width="365" height="74" alt="image" src="https://github.com/user-attachments/assets/b294a3de-37c8-4e4b-9b0a-c29975392f94" />
 
 ## 기여 전 확인사항
 
