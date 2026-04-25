@@ -163,11 +163,18 @@ flowchart TD
   RELEASE_PR --> |"2. Release PR Approve & Merge<br/>(개발자)"| TAG
   TAG --> PUBLISH
 ```
-1. GitHub UI에서 Actions탭 > Workflow 목록 중, 'Release PR ⬆️' 클릭 > Run workflow 클릭 > Branch: main, Version bump type은 patch/minor/major 중 선택
+1. Release PR 생성: GitHub UI에서 Actions탭 > 좌측 사이드바 Workflow 목록 중, 'Release PR ⬆️' 클릭 > Run workflow 클릭 > Branch는 main, Version bump type은 patch/minor/major 중 선택 > 'Run workflow'버튼 클릭
 <img width="800" height="100" alt="image" src="https://github.com/user-attachments/assets/470331db-9b8d-4695-96fb-58481fd0e78e" />
 <br/>
 <img width="384" height="346" alt="image" src="https://github.com/user-attachments/assets/1a0f27d2-f0ff-41a9-913e-3208c929992a" />
+<br/>
 
+- patch: 하위 호환성을 유지하면서 버그를 수정했을 때
+  - 기능 추가 없이 오타를 고치거나 성능을 개선하는 등 사소한 수정일 때
+- minor: 하위 호환성을 유지하면서 새로운 기능을 추가했을 때
+  - 새로운 컴포넌트나 함수가 생겼지만, 기존 기능도 그대로 쓸 수 있을 때
+- major: 호환되지 않는 API 변경 사항이 생겼을 때 (이전 버전과 호환 안 됨)
+  - 기능이 완전히 바뀌거나 삭제되어, 사용자가 코드를 고쳐야 할 때 (Breaking Changes)
 <br/>
 <br/>
 2. 생성된 Release PR Approve & Merge
@@ -180,8 +187,10 @@ flowchart TD
 3. Release PR이 Merge되면 자동으로 태그 & GitHub Release Draft 생성됨
 <br/>
 
-4. 생성된 Release Draft > Edit모드 > Publish release
+4. GitHub의 Code 탭 클릭 > 오른쪽 중간부분의 Release 부분 클릭
 <img width="354" height="159" alt="image" src="https://github.com/user-attachments/assets/6814aba1-21c1-4192-83f9-eb35c9a4872a" />
+
+-> 생성된 Release Draft의 Edit모드 클릭 > Release notes 등 수정 후 'Publish release'버튼 클릭
 <br/>
 <br/>
 
