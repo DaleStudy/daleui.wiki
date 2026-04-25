@@ -187,10 +187,10 @@ flowchart TD
 3. Release PR이 Merge되면 자동으로 태그 & GitHub Release Draft 생성됨
 <br/>
 
-4. GitHub의 Code 탭 클릭 > 오른쪽 중간부분의 Release 부분 클릭
+4. GitHub의 Code 탭 클릭 > 화면 오른쪽 중간부분의 Release 부분 클릭
 <img width="354" height="159" alt="image" src="https://github.com/user-attachments/assets/6814aba1-21c1-4192-83f9-eb35c9a4872a" />
 
--> 생성된 Release Draft의 Edit모드 클릭 > Release notes 등 수정 후 'Publish release'버튼 클릭
+-> 생성된 Release Draft의 Edit모드 > Release notes 등 수정 후 'Publish release'버튼 클릭
 <br/>
 <br/>
 
