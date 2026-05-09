@@ -59,6 +59,19 @@ bun run dev
 - 이슈가 스프린트 1회 이상 이관될 경우 `spillover` label을 추가해주세요.
 - 이슈가 스프린트 2회 이상 이관될 경우 공론화하고 blocker 여부를 확인하여 해결 방향을 정리해주세요.
 
+### 주간 회의록 이슈 자동 생성
+
+주간 Sprint 회의록 이슈는 GitHub Actions를 통해 자동으로 생성됩니다.
+
+평소에는 별도 Repository Variables 설정 없이 동작합니다.  
+비정규 스프린트 등으로 특정 주의 회의록 이슈 생성을 건너뛰어야 할 때만 Repository Variables에 아래 값을 설정해 주세요.
+
+| Variable | 설명 | 값 |
+|---|---|---|
+| `SKIP_NEXT_RUN` | 다음 회의록 이슈 생성을 건너뜁니다. | `true` |
+
+건너뛰기가 끝난 뒤에는 `SKIP_NEXT_RUN` 값을 삭제하거나 비워두면 다음 실행부터 다시 회의록 이슈가 생성됩니다.
+
 ## PR 관리
 
 1. [프로젝트 보드](https://github.com/orgs/DaleStudy/projects/9)에서 `To Do` 상태의 티켓을 선택하고 본인에게 할당해 주세요.
