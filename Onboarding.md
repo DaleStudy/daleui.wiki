@@ -20,8 +20,14 @@
 - 프리텐다드: https://cactus.tistory.com/306
 - JetBrains Mono: https://www.jetbrains.com/lp/mono/
 
+## 커피챗
+
+- 신규 팀원이 합류하면 한 달 이내에 기존 팀 멤버들과 비정기 커피챗을 진행합니다.
+- 커피챗은 기존 멤버가 신규 팀원에게 먼저 요청합니다.
+
 ## Chromatic
 
 TODO
 
-문서 최종 수정일: 2025-04-23
+
+문서 최종 수정일: 2026-05-15
