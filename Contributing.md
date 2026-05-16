@@ -63,14 +63,15 @@ bun run dev
 
 주간 Sprint 회의록 이슈는 GitHub Actions를 통해 자동으로 생성됩니다.
 
-평소에는 별도 Repository Variables 설정 없이 동작합니다.  
-비정규 스프린트 등으로 특정 주의 회의록 이슈 생성을 건너뛰어야 할 때만 Repository Variables에 아래 값을 설정해 주세요.
+이 자동화는 현재 프로젝트의 Sprint 일정 기준으로 동작합니다. 평소에는 별도 Repository Variables 설정 없이 동작합니다.
+비정규 스프린트나 쉬어가는 주 등으로 특정 주의 회의록 이슈 생성을 건너뛰어야 할 때만, 자동 실행 시간 전에 Repository Variables에 아래 값을 설정해 주세요.
 
 | Variable | 설명 | 값 |
 |---|---|---|
-| `SKIP_NEXT_RUN` | 다음 회의록 이슈 생성을 건너뜁니다. | `true` |
+| `SKIP_NEXT_RUN` | 다음 자동 회의록 이슈 생성을 건너뜁니다. | `true` |
 
-건너뛰기가 끝난 뒤에는 `SKIP_NEXT_RUN` 값을 삭제하거나 비워두면 다음 실행부터 다시 회의록 이슈가 생성됩니다.
+건너뛰기 설정이 더 이상 필요하지 않은 경우, `SKIP_NEXT_RUN` 값을 비워두면 다음 자동 실행부터 다시 회의록 이슈가 생성됩니다.
+수동으로 회의록 이슈를 생성해야 하는 경우에는 GitHub Actions 탭에서 `Create Weekly Meeting Issue` 워크플로를 선택한 뒤, `Run workflow`를 실행하면 됩니다.
 
 ## PR 관리
 
