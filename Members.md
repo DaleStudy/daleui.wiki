@@ -1,16 +1,5 @@
 깃허브 팀: https://github.com/orgs/DaleStudy/teams/daleui
 
-## 달레
-
-블로그📝 쓰고 유튜브📺 찍는 18년 차 새싹🌱 개발자입니다. 오픈 소스로 디자인 시스템을 만들어보겠다는 무모한 도전을 함께 해주셔서 감사합니다! 🙏 소중한 시간과 재능을 기여해주신 분들께 좋은 경험을 드릴 수 있도록 노력하겠습니다. 🙇 결과 뿐만 아니라 과정도 뜻깊은 프로젝트가 되도록 우리 한 팀이 되어 잘 해보아요! 💪
-
-- Role: Engineer (+ 프로젝트 홍보, 후원금 모금, 마음 관리?, what else??)
-- GitHub: https://github.com/DaleSeo
-- Discord: DaleSeo
-- LinkedIn: https://www.linkedin.com/in/daleseo/
-- Location: 🇨🇦 Toronto
-- Capacity: 5hr/week
-
 ## Helena
 
 디자인 시스템 구축은 프론트엔드 엔지니어로서 꼭 경험해보고 싶던 도전이었는데, 직접 기여할 기회를 얻게 되어 정말 설렙니다! 단순히 디자인을 반영하는 개발이 아닌, 디자인 시스템을 더 체계적으로 만들고 개선하는 과정에서 한 단계 더 성장하고 싶어요. 달레 스터디에서 함께해온 시간만큼, 이번에도 좋은 배움과 협업이 될 거라고 믿습니다. 다 같이 멋진 Dale UI 만들어봐요!🎨✨
@@ -201,7 +190,6 @@
 - Location: 🇰🇷 Seoul
 - Capacity: 5 hr/week
 
-
 ## Evan (에반)
 
 안녕하세요~ 한국에서 프론트엔드 개발자로 일하다가 지금은 캐나다/토론토에서 풀스택 개발하고 있는 에반입니다.
@@ -212,5 +200,16 @@
 - GitHub: https://github.com/sounmind
 - Discord: Evan
 - LinkedIn: https://www.linkedin.com/in/suhyeong-evan-lee/
+- Location: 🇨🇦 Toronto
+- Capacity: 5hr/week
+
+## 달레
+
+블로그📝 쓰고 유튜브📺 찍는 18년 차 새싹🌱 개발자입니다. 오픈 소스로 디자인 시스템을 만들어보겠다는 무모한 도전을 함께 해주셔서 감사합니다! 🙏 소중한 시간과 재능을 기여해주신 분들께 좋은 경험을 드릴 수 있도록 노력하겠습니다. 🙇 결과 뿐만 아니라 과정도 뜻깊은 프로젝트가 되도록 우리 한 팀이 되어 잘 해보아요! 💪
+
+- Role: Engineer (+ 프로젝트 홍보, 후원금 모금, 마음 관리?, what else??)
+- GitHub: https://github.com/DaleSeo
+- Discord: DaleSeo
+- LinkedIn: https://www.linkedin.com/in/daleseo/
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
