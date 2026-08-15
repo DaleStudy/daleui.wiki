@@ -80,7 +80,7 @@ bun run dev
 1. 저장소를 Fork한 뒤 `main` 브랜치에서 기능 브랜치를 생성합니다.
 2. 소스 코드와 테스트 코드를 작성하고, PR 전 로컬 검증을 진행합니다. 토큰이나 키프레임을 변경한 경우 `panda codegen`으로 `styled-system/`을 재생성해 주세요.
 3. 원본 저장소로 PR을 생성하고, 본문에서 **연결 이슈를 지정**합니다. (예: Closes #이슈번호)
-4. 디자인 변경이 포함되는 경우, PR에 **ui 라벨**을 추가해 Chromatic CI를 실행하고 디자이너 UI Review를 요청합니다.
+4. 디자인 변경이 포함되는 경우 PR에 **ui 라벨**을 추가해 주세요. Fork PR의 Chromatic 검증은 필요한 경우 메인테이너가 별도로 진행합니다.
 5. PR의 범위는 가능한 작게 유지해 주세요. 합의나 병합 단위가 다른 변경은 별도 PR 또는 후속 이슈로 분리해 논의할 수 있습니다.
 
 #### 4. 팀 검토 → 5. 병합 또는 후속 이슈
@@ -136,16 +136,17 @@ bun run dev
 
 - 최소 한 명 이상의 관리자에게 PR 검토와 코멘트를 받아 주세요.
 - 변경 요청이 있을 경우, 수정을 반영한 후 다시 푸시하고 리뷰를 요청해 주세요.
-- 디자인 변경이 있을 경우, PR에 ui 태그를 달아서 Chromatic을 실행해 주세요.
-- UI Review 체크에서 해당 디자인을 담당한 디자이너에게 리뷰를 요청해 주세요.
-  (생성된 PR의 하단 Merge 부분에서 확인할 수 있음)
-  <img width="850" height="650" alt="image" src="https://github.com/user-attachments/assets/418d8c76-f515-4b46-8723-57a654fdfa34" />
+- 디자인 변경이 있을 경우 PR에 **ui 라벨**을 추가해 주세요.
+- **ui 라벨**이 추가된 PR은 Chromatic의 UI Review와 UI Tests를 진행합니다. Fork PR의 Chromatic 검증은 메인테이너가 진행합니다.
 
-> UI Review: 작업 내역을 디자인 담당자에게 확인 요청하는 작업
+Chromatic의 UI Review와 UI Tests는 PR 하단의 Merge 영역에서 확인할 수 있습니다.
+
+<img width="850" height="650" alt="image" src="https://github.com/user-attachments/assets/418d8c76-f515-4b46-8723-57a654fdfa34" />
+
+> UI Review: 디자인 변경 내역을 담당 디자이너가 확인하는 작업
+> UI Tests: 코드 변경으로 발생한 UI 차이가 의도된 변경인지 Chromatic 스냅샷을 비교하며 확인하는 작업
 
 <img width="850" height="446" alt="image" src="https://github.com/user-attachments/assets/9da000d4-e21a-460d-9c6f-1fb1f60c4a20" />
-
-> UI Tests: 코드 변경이 의도치 않은 UI 변화를 일으키지 않았는지, Chromatic 스냅샷을 하나씩 비교하며 개발자가 직접 확인하는 작업
 
 - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합해 주세요.
 - 이후 릴리즈를 통해 기여한 내용이 배포됩니다.
