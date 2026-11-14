@@ -146,6 +146,19 @@ Chromatic의 UI Review와 UI Tests는 PR 하단의 Merge 영역에서 확인할 
 > UI Review: 디자인 변경 내역을 담당 디자이너가 확인하는 작업
 > UI Tests: 코드 변경으로 발생한 UI 차이가 의도된 변경인지 Chromatic 스냅샷을 비교하며 확인하는 작업
 
+Chromatic은 TurboSnap으로 변경된 스토리만 촬영합니다. Panda CSS가 생성하는
+공통 스타일은 스토리의 모듈 의존성만으로 영향을 추적할 수 없으므로,
+`chromatic.config.json`의 `externals`에 지정한 토큰·스타일·설정 파일이 바뀌면
+전체 스토리를 다시 촬영합니다. Chromatic 설정 자체도 포함해 설정 변경 시
+이전 스냅샷을 재사용하지 않도록 합니다.
+
+공통 CSS 생성에 영향을 주는 파일을 추가할 때는 `externals`와
+`.github/workflows/chromatic.yml`, `.github/labeler.yml`의 UI 경로도 함께 확인해주세요.
+전체 재촬영은 기준 이미지의 자동 승인이 아닙니다. 차이가 의도된 변경인지
+확인한 뒤 Chromatic에서 승인해주세요.
+
+자세한 내용은 [Chromatic의 외부 파일 변경 감지 문서](https://www.chromatic.com/docs/turbosnap/setup/#specify-external-files-to-trigger-a-full-re-test-when-they-change)를 참고해주세요.
+
 <img width="850" height="446" alt="image" src="https://github.com/user-attachments/assets/9da000d4-e21a-460d-9c6f-1fb1f60c4a20" />
 
 - **최소 1개의 승인**을 받은 후 `main` 브랜치에 병합해 주세요.
