@@ -9,7 +9,7 @@
 - Discord: Helena
 - LinkedIn: https://www.linkedin.com/in/yolophg/
 - Location: 🇨🇦 Toronto
-- Capacity: 5hr/week
+- Capacity: 3-5hr/week
 
 ## hyoseong
 
@@ -21,7 +21,7 @@
 - Discord: hyoseong
 - LinkedIn: https://www.linkedin.com/in/hyoseong1994/
 - Location: 🇰🇷 Seoul
-- Capacity: 6hr/week
+- Capacity: 3-5hr/week
 
 ## Ria (리아)
 
@@ -34,7 +34,7 @@
 - Discord: ria_o
 - LinkedIn: https://www.linkedin.com/in/riaoh/
 - Location: 🇰🇷 Seoul
-- Capacity: 8hr/week
+- Capacity: 3-5hr/week
 
 ## 윤섭
 
@@ -45,18 +45,7 @@
 - Discord: Yunsup Sim
 - LinkedIn: https://www.linkedin.com/in/pedogunu/
 - Location: 🇰🇷 Seoul
-- Capacity: 10 hr/week
-
-## 승현
-서비스 기획자 & 프로덕트 디자이너로 일해왔습니다. 현재는 한국입니다
-(지금은 일을 쉬고 프론트엔드를 은밀하게 공부하고있습니다...)  
-
-- Role: Designer
-- GitHub: https://github.com/sseung30
-- Discord: Seung
-- Location: 🇰🇷 Seoul
-- Capacity: 4-5 hr/week
-
+- Capacity: 3-5 hr/week
 
 ## 자혜
 안녕하세요, 한국에서 프로덕트 디자이너로 일하고 있습니다.
@@ -66,8 +55,14 @@
 - GitHub: https://github.com/jj5u
 - Discord: Jahye
 - Location: 🇰🇷 Seoul
-- Capacity: 5 hr/week
+- Capacity: 3-5hr/week
 
+## 주이
+- Role: Designer
+- GitHub: https://github.com/zuikim
+- Discord: Jui
+- Location: 🇨🇦 Toronto
+- Capacity: 
 ---
 # 과거 팀원
 
@@ -213,3 +208,15 @@
 - LinkedIn: https://www.linkedin.com/in/daleseo/
 - Location: 🇨🇦 Toronto
 - Capacity: 5hr/week
+
+
+## 승현
+서비스 기획자 & 프로덕트 디자이너로 일해왔습니다. 현재는 한국입니다
+(지금은 일을 쉬고 프론트엔드를 은밀하게 공부하고있습니다...)  
+
+- Role: Designer
+- GitHub: https://github.com/sseung30
+- Discord: Seung
+- Location: 🇰🇷 Seoul
+- Capacity: 4-5 hr/week
+
